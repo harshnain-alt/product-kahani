@@ -1,0 +1,218 @@
+{
+  "title": "Comet Pataka: The Sneaker That Comes in a Cracker Box",
+  "description": "A red sneaker made as a tribute to the Diwali ladi, from its paper shells to its fuse. Even the box joins in.",
+  "hashtags": [
+    "ProductKahani",
+    "CometPataka",
+    "Diwali",
+    "Sneakers",
+    "Homegrown"
+  ],
+  "scenes": [
+    {
+      "say": "This shoe box says ten thousand shells.",
+      "headline": "10000 Shells?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.28,
+          "y": 0.62,
+          "zoom": 2.4
+        },
+        {
+          "photo": 3,
+          "x": 0.85,
+          "y": 0.42,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "This is Comet Pataka, a Diwali ladi tribute.",
+      "headline": "Diwali Ladi",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Firecracker red, like the old paper shells.",
+      "headline": "Paper Shell Red",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Gold overlays for the glittering cracker powder.",
+      "headline": "Gold Powder",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.56,
+          "y": 0.36,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "White laces, like fresh wicks.",
+      "headline": "Fresh Wicks",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.66,
+          "y": 0.38,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Jagged cuts copy a burst ladi's torn paper.",
+      "headline": "Torn Edges",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.4,
+          "y": 0.5,
+          "zoom": 1.8
+        },
+        {
+          "photo": 2,
+          "x": 0.3,
+          "y": 0.88,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why ten thousand shells?",
+      "headline": "Why 10000 shells?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Because the box is a cracker pack. No fireworks inside.",
+      "headline": "Cracker Box",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        },
+        {
+          "photo": 3,
+          "x": 0.78,
+          "y": 0.44,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Story a Day",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/lateral_yellow_patch.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom_dec8e96f-4292-4e0d-ad38-962261299810.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/front_2f7c6d5b-21fd-495c-98b3-b4b4183e5ab1.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/sole_75a2eb23-6c1b-41b8-b1de-03230e2c69f6.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/lifestyle_shots_1-min_13674edf-7a0f-4bfd-88cd-b79f86902056.jpg?v=1729584411",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/extra_patches_2.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/1_yellow_patch.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom_sole.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/back_red_patch.jpg?v=1728547203",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/back_plain_red_patch_1.jpg?v=1729605957",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

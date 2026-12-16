@@ -1,0 +1,45 @@
+{
+  "title": "Bic Cristal",
+  "brandName": "Bic",
+  "url": "https://en.wikipedia.org/wiki/Bic_Cristal",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "It was launched in December 1950 and is the bestselling pen in the world. The 100 billionth was sold in September 2006. Its six sided shape copies a standard pencil. It is in the permanent collection of the Museum of Modern Art in New York. The cap has a small hole, added in 1991, to reduce the risk of suffocation if someone inhales the cap. A second tiny hole in the barrel keeps the air pressure the same inside and outside the pen.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4949899799599198,
+      "creator": "Trounce",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=3777242"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4938488576449913,
+      "creator": "Trounce",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=3778507"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.4938488576449913,
+      "creator": "Trounce",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=3778509"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.4938488576449913,
+      "creator": "Trounce",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=3778499"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.4938488576449913,
+      "creator": "Trounce",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=3778511"
+    }
+  ]
+}

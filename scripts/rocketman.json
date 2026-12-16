@@ -1,0 +1,207 @@
+{
+  "title": "This Comet Sneaker Hides a Pocket on Its Heel | Rocketman",
+  "description": "Comet Rocketman is a tribute to Gaganyaan, India's first human spaceflight. The heel tab holds a detachable pouch inspired by the utility pockets on spacesuits.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "Gaganyaan",
+    "SneakerStory",
+    "HomegrownBrands"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker hides a pocket on its heel.",
+      "headline": "Wait, a pocket?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.18,
+          "y": 0.3,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.77,
+          "y": 0.6,
+          "zoom": 2.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Rocketman, built on the X Lows.",
+      "headline": "Rocketman",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A tribute to Gaganyaan, India's first human spaceflight.",
+      "headline": "For Gaganyaan",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Crisp white ripstop nylon you can almost see through.",
+      "headline": "Semi see-through",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.6,
+          "y": 0.8,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Faux leather layers with blue and orange pops.",
+      "headline": "Space colours",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.52,
+          "zoom": 1.6
+        }
+      ],
+      "left": "Blue accents",
+      "right": "Orange accents"
+    },
+    {
+      "say": "Inside the star, an embroidered space shuttle.",
+      "headline": "Tiny shuttle",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.43,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why the pocket?",
+      "headline": "Why a heel pocket?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Spacesuits have tiny utility pockets. This one detaches!",
+      "headline": "Detachable pouch",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.18,
+          "y": 0.3,
+          "zoom": 2
+        },
+        {
+          "photo": 3,
+          "x": 0.49,
+          "y": 0.62,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for a product story daily.",
+      "headline": "Story a day",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/aold_out.jpg?v=1786452505",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-2_b3daaa32-a972-42b1-ba80-be2fd5d9cfac.jpg?v=1786092117",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/final_1_1.jpg?v=1786291606",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/OnFeets.jpg?v=1786092117",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-16_874505b0-ab6a-48b0-9468-aa5655e9164d.jpg?v=1786096756",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-5_67159b9f-e521-402d-a14d-d781ca28374a.jpg?v=1786092117",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-15_c33090e5-e2e0-4e29-b1e9-5ad66e70b646.jpg?v=1786096756",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/final_2_1.jpg?v=1786291607",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-14_1cab60bc-f676-4b08-a17d-3fc7ede3d349.jpg?v=1786096756",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

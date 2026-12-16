@@ -1,0 +1,213 @@
+{
+  "title": "This Black Sneaker Hides a Secret After Dark | Comet Jugnu",
+  "description": "Comet named this sneaker after the firefly, and the name is a hint. Here is the story behind Jugnu.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "Jugnu",
+    "SneakerStory",
+    "HomegrownBrands"
+  ],
+  "scenes": [
+    {
+      "say": "This all black sneaker hides a secret after dark.",
+      "headline": "Lights off",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.42,
+          "y": 0.47,
+          "zoom": 2.2
+        },
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.68,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Its name, Jugnu, means firefly.",
+      "headline": "Little firefly",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A tribute to artists who set the world ablaze.",
+      "headline": "Never Shy",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.45,
+          "y": 0.7,
+          "zoom": 1.4
+        },
+        {
+          "photo": 8,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Look closely. Tiny dots, like a swarm.",
+      "headline": "Spot the swarm",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.42,
+          "y": 0.38,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Even the tongue tag carries a little firefly.",
+      "headline": "Bug on the tag",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.8,
+          "y": 0.47,
+          "zoom": 2.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Synthetic leather up top, rubber below.",
+      "headline": "Built to walk",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "Synth leather",
+      "right": "100% rubber"
+    },
+    {
+      "say": "So where are the fireflies?",
+      "headline": "Where's the glow?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Charge in light forty five minutes, glow up to thirty.",
+      "headline": "They glow",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.5
+        },
+        {
+          "photo": 4,
+          "x": 0.45,
+          "y": 0.47,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Story a day",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Lateral-view-min_ef1bebee-5226-40ea-ab5b-bac82b7275b1.jpg?v=1708345723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom-in-shot-min_67756636-6f6e-46f4-9ed6-034a59e406b0.jpg?v=1708345723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/front-3-4-min_0337c5bc-76f4-48db-a201-28b565a2349d.jpg?v=1708345723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom-in-sole-min_b7a1f950-18c6-4e10-a2a3-d0da1715e17b.jpg?v=1708345723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Artboard4_22f19524-d21e-458d-b8e2-bd3eba15b986.png?v=1708345723",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/jugnuman.png?v=1708345723",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Extra-lacing_1_-min.jpg?v=1708345723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Artboard3.png?v=1708345723",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Artboard1.png?v=1708345723",
+      "width": 1080,
+      "height": 1464
+    }
+  ]
+}

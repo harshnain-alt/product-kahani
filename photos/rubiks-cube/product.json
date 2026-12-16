@@ -1,0 +1,59 @@
+{
+  "title": "Rubiks Cube",
+  "brandName": "Rubik's",
+  "url": "https://en.wikipedia.org/wiki/Rubik%27s_Cube",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "Invented in 1974 by Erno Rubik, a Hungarian sculptor and professor of architecture who taught design in Budapest. He was trying to solve a structural problem: how can many small parts move independently while still holding together as one object. It was first called the Magic Cube. After he scrambled his own creation, it took him about a month of trial and error to solve it. It was renamed the Rubik's Cube in 1980. Around 500 million cubes had been sold worldwide as of January 2024, making it the world's bestselling puzzle and toy.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.3753581661891117,
+      "creator": "Miguel%20%C1.%20Padri%F1%E1n",
+      "license": "CC0",
+      "source": "https://stocksnap.io/photo/rubiks-cube-20GVW2WQKZ"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/5927249/photo-image-public-domain-free"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/5922003/photo-image-public-domain-free-game"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.7782426778242677,
+      "creator": "Keramot UL Islam",
+      "license": "CC0",
+      "source": "https://wordpress.org/photos/photo/603629b4d1/"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.9320754716981132,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/5923858/photo-image-public-domain-hand-person"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/5911459/photo-image-public-domain-hand-brain"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/5906271/photo-image-public-domain-free-game"
+    }
+  ]
+}

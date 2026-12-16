@@ -1,0 +1,197 @@
+{
+  "title": "This Comet Sneaker Is Secretly a Dessert Order",
+  "description": "Comet's Aeon V2 OFF THE MENU is built like a dessert shop's secret special. Here's what's hiding in its colours.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "SneakerStory",
+    "HomegrownBrands",
+    "IndianSneakers"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker hides a secret dessert order.",
+      "headline": "Secret order",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.35,
+          "y": 0.7,
+          "zoom": 2.2
+        },
+        {
+          "photo": 5,
+          "x": 0.3,
+          "y": 0.58,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It's Comet's take on a dessert shop special.",
+      "headline": "Designer Special",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The chef's special only regulars know about.",
+      "headline": "Secret batch",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.65,
+          "y": 0.45,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Suede, faux leather and zigzag chevron, all layered.",
+      "headline": "Layered up",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.6,
+          "zoom": 1.3
+        }
+      ],
+      "left": "Soft suede",
+      "right": "Zigzag chevron"
+    },
+    {
+      "say": "Plus Comet's signature shooting star.",
+      "headline": "Shooting star",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.25,
+          "y": 0.51,
+          "zoom": 2.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Underneath? A waffle outsole. Obviously.",
+      "headline": "Waffle base",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.28,
+          "y": 0.57,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why these exact colours?",
+      "headline": "Why these colours?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Pistachio, chocolate, cream and caramel. It's literally dessert.",
+      "headline": "Bon Appetit",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.6,
+          "y": 0.45,
+          "zoom": 1.3
+        },
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Story a day",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/lateral_3_9759f789-bbcd-44f3-8b36-f17f6a885dee.jpg?v=1788582513",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Front_Zoomed_Web_3.jpg?v=1788582514",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Angled_3.jpg?v=1788582513",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/New_4_f2338e36-b545-41b2-a7eb-88ccc216ecbc.jpg?v=1788430592",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Front_angled_3.jpg?v=1788582550",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Back_Angle_3.jpg?v=1788582513",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Back_3.jpg?v=1788582513",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "title": "Post-it: The Failed Glue That Became an Icon",
+  "description": "A 3M scientist tried to make super strong glue and ended up with one that peels right off. Nobody wanted it for five years, and even its famous yellow came about by chance.",
+  "hashtags": [
+    "ProductKahani",
+    "PostIt",
+    "3M",
+    "InventionStory",
+    "HappyAccidents"
+  ],
+  "scenes": [
+    {
+      "say": "Even its famous yellow was an accident.",
+      "headline": "Pure accident",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.45,
+          "y": 0.45,
+          "zoom": 2.2
+        },
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.31,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In nineteen sixty eight, Spencer Silver wanted super strong glue.",
+      "headline": "Spencer Silver",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "He got the opposite. Glue that peels right off.",
+      "headline": "Weak glue",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.52,
+          "y": 0.45,
+          "zoom": 1.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Five years, and nobody at three M wanted it.",
+      "headline": "Zero takers",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then Arthur Fry used it on his hymn book bookmark.",
+      "headline": "Hymn book fix",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        },
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.33,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why yellow?",
+      "headline": "Why yellow?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The lab next door just had yellow scrap paper.",
+      "headline": "Scrap paper",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.4
+        },
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Product Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

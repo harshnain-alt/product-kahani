@@ -1,0 +1,202 @@
+{
+  "title": "Comet X Lows Arcade: the galaxy hiding under your feet",
+  "description": "Comet's Arcade sneaker is a tribute to old school gaming, from token clinks to final bosses. Flip it over and there's a tiny solar system waiting on the sole.",
+  "hashtags": [
+    "ProductKahani",
+    "CometShoes",
+    "Sneakers",
+    "HomegrownBrands",
+    "MadeInIndia"
+  ],
+  "scenes": [
+    {
+      "say": "A tiny solar system hides under this shoe.",
+      "headline": "Look Closer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.64,
+          "y": 0.36,
+          "zoom": 2.4
+        },
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.38,
+          "zoom": 2.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet the Comet Arcade, a tribute to gaming.",
+      "headline": "Player One",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.48,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Token clink, joystick click, one life left.",
+      "headline": "Insert Coin",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.6,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "That bold star? Pure power up vibes.",
+      "headline": "Power Up",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.43,
+          "y": 0.68,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Sage green toe, cherry red collar.",
+      "headline": "Retro Palette",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "Sage toe",
+      "right": "Cherry collar"
+    },
+    {
+      "say": "Inside, SpaceWalk, a three layer cloud soft sole.",
+      "headline": "SpaceWalk Sole",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.72,
+          "zoom": 1.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why a galaxy down there?",
+      "headline": "Why planets below?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Flip it. Planets and orbits, a SpaceWalk wink.",
+      "headline": "Grip Galaxy",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.62,
+          "y": 0.4,
+          "zoom": 1.6
+        },
+        {
+          "photo": 4,
+          "x": 0.49,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Game On",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.48,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0007_lateral-min.jpg?v=1747974281",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0004_zoom-min.jpg?v=1747974281",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0001_front-min.jpg?v=1747974281",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/0022_lifestyle_shots_HD_arcade-min_f98ef397-c26c-4725-b32e-ac6a49e7b083-min.jpg?v=1753171631",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0005_sole-min.jpg?v=1753171631",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0000_extra_lacing-min.jpg?v=1753171631",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0006_sole_zoom-min.jpg?v=1753171631",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_0002_back-min.jpg?v=1753171631",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "title": "The toddler question behind the Polaroid instant camera",
+  "description": "On a family trip to Santa Fe, a three year old asked her dad one simple question. Edwin Land had his answer within an hour, and it became the instant camera.",
+  "hashtags": [
+    "ProductKahani",
+    "Polaroid",
+    "InstantCamera",
+    "EdwinLand",
+    "StoryBehindTheProduct"
+  ],
+  "scenes": [
+    {
+      "say": "This camera began with a three year old's question.",
+      "headline": "Blame the toddler",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.53,
+          "y": 0.63,
+          "zoom": 2.2
+        },
+        {
+          "photo": 2,
+          "x": 0.3,
+          "y": 0.68,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Edwin Land made it. Spot his name?",
+      "headline": "LAND = Edwin",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.3,
+          "y": 0.52,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "By 1948, photos in about a minute.",
+      "headline": "60 second photos",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "First fifty seven sold in Boston before Christmas.",
+      "headline": "Boston, 1948",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.55,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The spark? A family holiday in Santa Fe.",
+      "headline": "Santa Fe trip",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Land clicked his daughter Jennifer.",
+      "headline": "Model: Jennifer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.44,
+          "y": 0.73,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what did she ask?",
+      "headline": "What did she ask?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Why can't I see it now? An hour later, instant camera idea.",
+      "headline": "Instant idea",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.8,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Daily kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

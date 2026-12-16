@@ -1,0 +1,139 @@
+{
+  "title": "The Walkman began as a reporter's tape recorder",
+  "description": "Masaru Ibuka just wanted his music on business trips. So the Sony audio team turned a journalist's recorder into the first Walkman.",
+  "hashtags": [
+    "walkman",
+    "sony",
+    "productkahani",
+    "retrotech",
+    "designstory"
+  ],
+  "scenes": [
+    {
+      "say": "The first Walkman was a reporter's recorder.",
+      "headline": "TPS-L2",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.52,
+          "y": 0.58,
+          "zoom": 2.2
+        },
+        {
+          "photo": 2,
+          "x": 0.42,
+          "y": 0.62,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Sony co-founder Masaru Ibuka loved music on trips.",
+      "headline": "Masaru Ibuka",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "But he lugged a bulky recorder just for songs.",
+      "headline": "Heavy luggage",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.3,
+          "y": 0.55,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So he asked his audio team for help.",
+      "headline": "March 1979",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.6,
+          "y": 0.55,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what did they build?",
+      "headline": "What did they build?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "They reworked the Pressman, a tiny recorder for journalists.",
+      "headline": "Reporter's tool",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.62,
+          "zoom": 1.1
+        }
+      ],
+      "left": "Pressman",
+      "right": "Walkman"
+    },
+    {
+      "say": "Expected five thousand a month, it sold thirty thousand in two.",
+      "headline": "30,000+ sold",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

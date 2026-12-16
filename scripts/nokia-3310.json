@@ -1,0 +1,160 @@
+{
+  "title": "The Nokia 3310 Became a Country's Official Emoji",
+  "description": "This chunky little phone sold 126 million units and earned a reputation as indestructible. Then a whole country made it a national emoji.",
+  "hashtags": [
+    "Nokia3310",
+    "ProductKahani",
+    "PhoneStory",
+    "Unbreakable",
+    "Finland"
+  ],
+  "scenes": [
+    {
+      "say": "A country made this phone its emoji.",
+      "headline": "Emoji status",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.43,
+          "y": 0.22,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.47,
+          "y": 0.28,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet the Nokia thirty three ten.",
+      "headline": "Nokia 3310",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It sold one hundred twenty six million units.",
+      "headline": "126 million",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Why? Super tough, and the battery kept going.",
+      "headline": "Built tough",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.42,
+          "y": 0.72,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The internet jokes it is indestructible.",
+      "headline": "Indestructible",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In twenty seventeen, it came back.",
+      "headline": "2017 comeback",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.46,
+          "y": 0.29,
+          "zoom": 1.8
+        },
+        {
+          "photo": 2,
+          "x": 0.55,
+          "y": 0.5,
+          "zoom": 1.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So which country made it an emoji?",
+      "headline": "Which country?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Finland, in twenty fifteen. The emoji's name? The Unbreakable.",
+      "headline": "The Unbreakable",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

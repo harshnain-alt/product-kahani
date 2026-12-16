@@ -1,0 +1,166 @@
+{
+  "title": "The Ambassador: India's Most Desi Car Was Born British",
+  "description": "The Amby ruled Indian roads for 57 years, from netas to Kolkata taxis. But its story began in Britain.",
+  "hashtags": [
+    "Ambassador",
+    "HindustanMotors",
+    "ProductKahani",
+    "IndianCars",
+    "Kolkata"
+  ],
+  "scenes": [
+    {
+      "say": "India's most desi car was born British.",
+      "headline": "Born where?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.82,
+          "y": 0.62,
+          "zoom": 2.2
+        },
+        {
+          "photo": 0,
+          "x": 0.62,
+          "y": 0.62,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet the Amby, made by Hindustan Motors from 1957.",
+      "headline": "The Amby",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Netas and officers rode it, all in white.",
+      "headline": "Sarkari Sawari",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.1
+        },
+        {
+          "photo": 2,
+          "x": 0.65,
+          "y": 0.6,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Kolkata made it a yellow taxi legend.",
+      "headline": "Peeli Taxi",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.30000000000000004,
+          "y": 0.5,
+          "zoom": 1.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "And India's first diesel car.",
+      "headline": "Diesel First",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So where did it really come from?",
+      "headline": "So where's it from?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In 1956, Hindustan Motors bought a British design.",
+      "headline": "British Roots",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Rights and tooling, then it ran 57 years.",
+      "headline": "57 Years",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.45,
+          "y": 0.5,
+          "zoom": 1.1
+        },
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow Along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

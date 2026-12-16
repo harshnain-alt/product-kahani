@@ -1,0 +1,202 @@
+{
+  "title": "This Sneaker Comes With a Knife in the Box",
+  "description": "Comet's Orange is a tribute to sharing oranges on summer holidays. You peel it yourself, so no two pairs end up the same.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "SneakerStory",
+    "HomegrownBrands",
+    "MadeInIndia"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker comes with a knife.",
+      "headline": "Wait, what?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.55,
+          "y": 0.73,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.35,
+          "y": 0.62,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A tribute to grandmothers peeling summer oranges.",
+      "headline": "Summer holidays",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.25,
+          "y": 0.15,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "One person peels, everyone reaches in.",
+      "headline": "Share a slice",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It arrives wrapped in clean white canvas.",
+      "headline": "Built on X Lows",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.7,
+          "y": 0.5,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Underneath, soft orange microfibre with white lines, like pith.",
+      "headline": "Hidden pith",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.25,
+          "y": 0.55,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Even the heels say freshly peeled and squeeze me.",
+      "headline": "Heel notes",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.5
+        }
+      ],
+      "left": "Freshly Peeled",
+      "right": "Squeeze Me!"
+    },
+    {
+      "say": "So why would a shoe need a knife?",
+      "headline": "Why the knife?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Peel the star, the heel, or everything.",
+      "headline": "No two alike",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        },
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.55,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Daily kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/01.jpg?v=1772786014",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/05.jpg?v=1773061235",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdp.jpg?v=1773233727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/04.jpg?v=1773233727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/02.jpg?v=1773233727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/09.jpg?v=1773233727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/New_On_Feet.jpg?v=1773233727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/07.jpg?v=1773233727",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

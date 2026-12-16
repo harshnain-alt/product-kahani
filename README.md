@@ -58,7 +58,7 @@ Each run saves three files in `output/`: the MP4, a cover image, and a `.txt` wi
 
 `.github/workflows/daily.yml` starts every evening:
 
-1. **Pick:** the brand in `brands.json` that has waited longest, then its product with the richest story that has no video yet.
+1. **Pick:** the next product in the `queue` in `brands.json`. It mixes famous products, such as the Ambassador, Rubik's Cube and Post-it, with Comet sneakers. When the queue is finished, it looks for a new product from the brands listed there.
 2. **Make:** the full video, saved to `output/`.
 3. **Post:** to YouTube Shorts, and to Instagram Reels if it is connected, at 7:30 PM India time, or 8:30 PM on Saturdays. Change the times in `brands.json`.
 
@@ -89,6 +89,7 @@ Change the name, handle, voice and colours in `brand.json`. If the voice says a 
 
 - Comet product photos and names belong to Comet and are used with permission.
 - Rose Silence visuals and names belong to Averra.
-- Product Kahani is independent and is not run by either brand.
+- Famous products use photos that are public domain, CC0 or CC BY. Each `photos/<name>/product.json` lists the photographer, licence and source, and every video's description credits the photos it shows. Their facts come from the linked Wikipedia pages.
+- Product Kahani is independent and is not run by any of these brands.
 - The music is original. The voice is synthetic, not a real person's.
 - No keys are in the code. Posting keys live in GitHub secrets, and `.env` and `client_secret*.json` are in `.gitignore`.

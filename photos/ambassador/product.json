@@ -1,0 +1,59 @@
+{
+  "title": "Ambassador",
+  "brandName": "Hindustan",
+  "url": "https://en.wikipedia.org/wiki/Hindustan_Ambassador",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "The Hindustan Ambassador, made by Hindustan Motors from 1957 to 2014. The car was actually British by birth: it was based on the Morris Oxford Series III, and in 1956 Hindustan Motors bought the rights and the tooling. People nicknamed it the Amby. It dominated official government use and was popular as a taxi, including the yellow taxis of Kolkata. It was also the first diesel car in India. It stayed in production for 57 years.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.5070921985815602,
+      "creator": "Biswarup Ganguly",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=37520989"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.5017667844522968,
+      "creator": "Christian Haugen from Trondheim, Norway",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=16391181"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.5017667844522968,
+      "creator": "Christian Haugen from Trondheim, Norway",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=16391057"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "shankar s. from Dubai, united arab emirates",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=69552199"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.3385826771653544,
+      "creator": "andreboeni",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=110142584"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.3385826771653544,
+      "creator": "andreboeni",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=110142583"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "Andrew Bone",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=187737486"
+    }
+  ]
+}

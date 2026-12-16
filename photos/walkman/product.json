@@ -1,0 +1,45 @@
+{
+  "title": "Walkman",
+  "brandName": "Sony",
+  "url": "https://en.wikipedia.org/wiki/Walkman",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "Sony co-founder Masaru Ibuka carried the company's bulky cassette recorder on business trips just to listen to music. In March 1979, at his request, the audio department modified the Pressman, a small recorder used by journalists, into a small cassette player. The blue and silver Walkman TPS-L2 went on sale in Japan on 1 July 1979. Sony predicted about 5,000 sales a month. It sold more than 30,000 in the first two months.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Xray40000 from Düsseldorf, Deutschland",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=82494396"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.585820895522388,
+      "creator": "Joost J. Bakker IJmuiden",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=123812323"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.5017667844522968,
+      "creator": "Takeshi Kuboki from Amagasaki, Japan",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=31858408"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "nagi usano",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=196593113"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1,
+      "creator": "Retired electrician",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=81377351"
+    }
+  ]
+}

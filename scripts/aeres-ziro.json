@@ -168,5 +168,57 @@
       "left": "",
       "right": ""
     }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/1_3_51800a3e-b926-4691-a182-302f80728fdd.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/2_4_f4f9cb41-7884-4bb8-91a9-aa9e885844dc.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_3_d928844c-2b09-4664-9c3d-0565e2f538f0.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/4_3_54d56293-bc04-416a-bdb4-275efc39b743.jpg?v=1794815421",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/5_3_4ab38906-b0f1-4799-82b1-51834e9c1404.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/6_2_5fd18cd7-912c-4b69-9379-e96a0f94b0f3.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/7_2_6818c1d7-bac9-4be6-ae42-4175214ad5b3.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/8_2_710599f7-b90b-4a66-91f1-765a5b2da04f.jpg?v=1794815421",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/9_2_cbd14b82-beab-4a38-ae80-adb2da0b4c54.jpg?v=1794815420",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/10_2_33ce76cd-d0f0-43d8-97a1-8e6dca2ad93f.jpg?v=1794815421",
+      "width": 3684,
+      "height": 4995
+    }
   ]
 }

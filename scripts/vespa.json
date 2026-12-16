@@ -1,0 +1,166 @@
+{
+  "title": "Vespa: The Scooter Secretly Named After a Bug",
+  "description": "A bomber plane maker lost its factory in the war and needed something new to build. Here is how an engineer who hated motorcycles gave the world the Vespa.",
+  "hashtags": [
+    "Vespa",
+    "ProductKahani",
+    "ScooterStory",
+    "DesignHistory",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "say": "This scooter's name is secretly a bug.",
+      "headline": "Secret name",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.78,
+          "y": 0.38,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Piaggio built bomber planes in Italy.",
+      "headline": "Bomber makers",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "War bombs flattened the factory.",
+      "headline": "Factory gone",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Engineer Corradino D'Ascanio, who hated motorcycles, got the job.",
+      "headline": "Hated bikes",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.55,
+          "y": 0.5,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Engine by the rear wheel, one steel body, like aircraft.",
+      "headline": "Built like a plane",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.3,
+          "y": 0.55,
+          "zoom": 1.6
+        }
+      ],
+      "left": "Engine at back",
+      "right": "One steel body"
+    },
+    {
+      "say": "So why Vespa?",
+      "headline": "Why call it Vespa?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Enrico Piaggio took one look: it looks like a wasp!",
+      "headline": "Sembra una vespa",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.78,
+          "y": 0.38,
+          "zoom": 2
+        },
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Fat rear, slim waist, antenna handlebars. Vespa means wasp.",
+      "headline": "Italian for wasp",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        },
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani, one product story a day.",
+      "headline": "Product Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

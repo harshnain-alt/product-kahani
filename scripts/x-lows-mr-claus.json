@@ -1,0 +1,201 @@
+{
+  "title": "The Secret Job of the Red Star on Comet Mr Claus",
+  "description": "A red and white sneaker made as a tribute to Santa. The star on its side has a festive job.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "Sneakers",
+    "Homegrown",
+    "Christmas"
+  ],
+  "scenes": [
+    {
+      "say": "This red star has a secret job.",
+      "headline": "Look Closer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.39,
+          "y": 0.66,
+          "zoom": 2.2
+        },
+        {
+          "photo": 8,
+          "x": 0.29,
+          "y": 0.47,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Comet's X Lows Mr Claus, a Santa tribute.",
+      "headline": "Mr Claus",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Santa red meets pristine white, like wrapped presents.",
+      "headline": "Gift Wrapped",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "Santa Red",
+      "right": "Pristine White"
+    },
+    {
+      "say": "SpaceWalk sole, light and cloud like.",
+      "headline": "Three Layers",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.4,
+          "y": 0.58,
+          "zoom": 1.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Built for rooftops and chimneys, says Comet. Cheeky.",
+      "headline": "Ho ho ho",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.49,
+          "y": 0.5,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Plus roomy toe boxes for broad Indian toes.",
+      "headline": "Toes Breathe",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.62,
+          "y": 0.58,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why the star?",
+      "headline": "Why the star?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It's the guiding light for Santa's sleigh ride.",
+      "headline": "Guiding Light",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.39,
+          "y": 0.66,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Daily Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/santa-min.jpg?v=1736237241",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom_1_-min_ffd61f6a-7828-4f86-8aa3-81824acaa856.jpg?v=1739213116",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/front-min_ed5cbfcd-5ae2-4f97-9303-63ee5d6a1185.jpg?v=1739213116",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/on_feet_santa-min.jpg?v=1775198215",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/sole_1_-min_1_Comp.jpg?v=1775198215",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom_2-min_2f008232-1424-428e-9b9c-500daa0ff27f.jpg?v=1743151447",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/extra-lacing_2_-min_1_COmp.jpg?v=1743151447",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/1_3_-min_b4030a07-d289-49df-ba41-5dd25d85368c.jpg?v=1743151447",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/back_2_-min_a424d704-51c9-40cc-aa0a-fe1d6c37e269.jpg?v=1743151447",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "title": "Lava Lamp",
+  "brandName": "Mathmos",
+  "url": "https://en.wikipedia.org/wiki/Lava_lamp",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "British entrepreneur Edward Craven Walker got the idea in a pub. He saw a homemade egg timer, made from a cocktail shaker, bubbling on the stove. In 1963 he launched the first lamp, called the Astro. The lamps have been made in Poole, England, since 1963, and the Astro turned 50 in 2013.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 0.6645817044566067,
+      "creator": "SchneiderMac",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=11875810"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4406779661016949,
+      "creator": "Dean Hochman from Overland Park, Kansas, U.S.",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=79022567"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 0.6666666666666666,
+      "creator": "Sam Howzit",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=55025054"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Sam Howzit",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=55025038"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 0.6666666666666666,
+      "creator": "Sam Howzit",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=55025056"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.7782426778242677,
+      "creator": "lauren.obj",
+      "license": "CC BY 4.0",
+      "source": "https://sketchfab.com/3d-models/482f9944e47d4084990605c356684407"
+    }
+  ]
+}

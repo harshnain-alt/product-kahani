@@ -1,0 +1,153 @@
+{
+  "title": "The Rubik's Cube stumped its own inventor",
+  "description": "Erno Rubik built a cube to solve a design problem, then could not solve the cube. Here is how long it took him.",
+  "hashtags": [
+    "productkahani",
+    "rubikscube",
+    "designstory",
+    "puzzle"
+  ],
+  "scenes": [
+    {
+      "say": "Its own inventor got stuck on this.",
+      "headline": "Stumped",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.28,
+          "y": 0.5,
+          "zoom": 2.2
+        },
+        {
+          "photo": 4,
+          "x": 0.72,
+          "y": 0.5,
+          "zoom": 2.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Erno Rubik, a sculptor teaching architecture in Budapest.",
+      "headline": "Erno Rubik",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "His puzzle: small parts moving, yet holding together.",
+      "headline": "Budapest, 1974",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.7
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "His answer: the twisting Magic Cube.",
+      "headline": "Magic Cube",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then he scrambled it, and got totally stuck.",
+      "headline": "Scrambled",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.28,
+          "y": 0.5,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So how long did it take?",
+      "headline": "How long to solve?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "About a month of trial and error.",
+      "headline": "One month",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.72,
+          "y": 0.5,
+          "zoom": 1.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Now around five hundred million have been sold.",
+      "headline": "500 million",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow for more",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

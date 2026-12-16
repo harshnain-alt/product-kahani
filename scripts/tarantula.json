@@ -1,0 +1,207 @@
+{
+  "title": "This black sneaker is hiding a spider's web",
+  "description": "Comet Tarantula is a homegrown sneaker built as a tribute to the spider. The real story is sewn into its quilted stitching.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "Sneakers",
+    "HomegrownBrands",
+    "IndianSneakers"
+  ],
+  "scenes": [
+    {
+      "say": "This black shoe hides a spider's home.",
+      "headline": "Look closer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.74,
+          "zoom": 2.2
+        },
+        {
+          "photo": 2,
+          "x": 0.75,
+          "y": 0.52,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Comet Tarantula, a tribute to the spider.",
+      "headline": "Comet Tarantula",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Incy wincy climbed. This one elevates.",
+      "headline": "Born to climb",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Wrapped in plush black suede.",
+      "headline": "Plush suede",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Sleek suede up top, solid rubber below.",
+      "headline": "Top to bottom",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "Plush suede",
+      "right": "Rubber sole"
+    },
+    {
+      "say": "Just keep it away from water.",
+      "headline": "No puddles",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So where is the spider hiding?",
+      "headline": "Where's the spider?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "That quilted stitching is a tarantula's web, sewn right in.",
+      "headline": "Stitched web",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.75,
+          "y": 0.52,
+          "zoom": 2
+        },
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.74,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/tarantula-min.jpg?v=1724839332",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom2-min_560b10ca-bbb2-41c7-a333-83635e3d057d.jpg?v=1724839332",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/front-min_db674697-826f-44ba-964d-12eaff490853.jpg?v=1724839332",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/sole-min_0e776551-b45b-4606-8d88-404cb159c1ad.jpg?v=1724839332",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Onfeet-min.jpg?v=1725216440",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/1_1_-min_1.jpg?v=1724842024",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/extra-lacing-min_523defeb-ad67-42ce-9292-c8f1c84d4241.jpg?v=1724839332",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/zoom-min_195a4176-e300-4342-9276-354bd861236a.jpg?v=1724839332",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/back-min_f3b427c5-b026-4f6d-91fd-c69c97f9b3f0.jpg?v=1724840104",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

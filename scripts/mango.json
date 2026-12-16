@@ -1,0 +1,206 @@
+{
+  "title": "Comet Mango: the sneaker with a raw heel and a ripe heel",
+  "description": "Comet's MANGO sneaker is a tribute to the Indian summer, right down to the heels. Look closely and one shoe is kaccha while the other is pakka.",
+  "hashtags": [
+    "ProductKahani",
+    "CometMango",
+    "HomegrownBrands",
+    "SneakerStory",
+    "IndianSummer"
+  ],
+  "scenes": [
+    {
+      "say": "One heel is raw. The other is ripe.",
+      "headline": "Read the heels",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.64,
+          "y": 0.58,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.29,
+          "y": 0.31,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Comet's Mango, an ode to Indian summer.",
+      "headline": "Summer memoir",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The upper fades yellow to red, like ripening aam.",
+      "headline": "Yellow to red",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.55,
+          "y": 0.6,
+          "zoom": 1.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Speckles and all, just like mango skin.",
+      "headline": "Spotted skin",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.3,
+          "y": 0.48,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Even the spare laces get red splashes.",
+      "headline": "Bonus laces",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.14,
+          "y": 0.59,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The box? Bright orange, pure aam season.",
+      "headline": "Aam season",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 9,
+          "x": 0.5,
+          "y": 0.7,
+          "zoom": 1.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what do the heels say?",
+      "headline": "What's on the heels?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Left says kaccha aam. Right says pakka aam.",
+      "headline": "Raw meets ripe",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.3
+        }
+      ],
+      "left": "Kaccha Aam",
+      "right": "Pakka Aam"
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "One story a day",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Lateral-view-min_9a4209bb-0bbf-4106-ac5b-82fe2b8d8065.jpg?v=1698138663",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Detail-zoom-min_03ffb445-90e2-4cd1-b22b-e0cf07978012.jpg?v=1698138663",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Sole-zoom-min_20978ddf-15b3-4589-9bfe-0327269e36a3.jpg?v=1698138663",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/boy.jpg?v=1698138663",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/girl.jpg?v=1698138663",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdppage2.jpg?v=1698138663",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/PDPPage.jpg?v=1698138663",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/extra-lacing_2_-min.jpg?v=1698234085",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Back-Flap_14a80959-ba5a-45cc-a44c-132277ba7241.jpg?v=1698234085",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3-4-Back-view-min_1589dee6-8ba8-474b-8c38-1c03864e900d.jpg?v=1698234085",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

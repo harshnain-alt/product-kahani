@@ -1,0 +1,52 @@
+{
+  "title": "Nokia 3310",
+  "brandName": "Nokia",
+  "url": "https://en.wikipedia.org/wiki/Nokia_3310",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "One of the most successful phones ever made, with 126 million units sold worldwide. It is famous for its toughness and long battery life, and online jokes call it indestructible. In November 2015 Finland chose it as one of the country's first three national emojis. The emoji is called 'The Unbreakable'. A new version of the phone was launched in 2017.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Khairil Yusof",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=170377987"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=102965074"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 0.6,
+      "creator": "Pixabay user bijutoha",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=64809731"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Kārlis Dambrāns",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=102965097"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 0.6721991701244814,
+      "creator": "Asim Bijarani",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=163904279"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 0.7502206531332745,
+      "creator": "K2025",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=180408644"
+    }
+  ]
+}

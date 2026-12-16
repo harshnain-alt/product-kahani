@@ -1,0 +1,160 @@
+{
+  "title": "The LEGO Brick Promise That Started in 1958",
+  "description": "A Danish carpenter's wooden toy workshop became LEGO. And a brick designed in 1958 still clicks into the ones made today.",
+  "hashtags": [
+    "lego",
+    "productkahani",
+    "brandstory",
+    "designhistory",
+    "toys"
+  ],
+  "scenes": [
+    {
+      "say": "This brick keeps a promise from nineteen fifty eight.",
+      "headline": "Tiny promise",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.33,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A Danish carpenter started with wooden toys.",
+      "headline": "Billund, Denmark",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Ole Kirk Christiansen called it Lego, nineteen thirty four.",
+      "headline": "Named in 1934",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "From leg godt, Danish for play well.",
+      "headline": "Leg godt",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.6,
+          "y": 0.65,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A magazine said plastic would never replace wood.",
+      "headline": "Wrong call",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The brick patent? Filed January nineteen fifty eight.",
+      "headline": "28 Jan 1958",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "What's the promise?",
+      "headline": "What's the promise?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Those bricks still click into today's bricks.",
+      "headline": "Still clicks",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.35,
+          "zoom": 2
+        },
+        {
+          "photo": 2,
+          "x": 0.65,
+          "y": 0.68,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Product Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

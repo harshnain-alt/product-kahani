@@ -1,0 +1,159 @@
+{
+  "title": "Play-Doh Was Never Meant to Be a Toy",
+  "description": "Before kids squished it, this putty had a much dirtier job. Here is how a wall cleaner became one of the world's most loved toys.",
+  "hashtags": [
+    "ProductKahani",
+    "PlayDoh",
+    "ProductStory",
+    "BrandHistory"
+  ],
+  "scenes": [
+    {
+      "say": "This toy was a wall cleaner.",
+      "headline": "Wall Cleaner?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.6,
+          "y": 0.45,
+          "zoom": 2.2
+        },
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Ohio, nineteen thirties. Wallpaper putty.",
+      "headline": "Cincinnati, 1930s",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Coal heated homes. This lifted the soot off.",
+      "headline": "Soot Remover",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.3,
+          "y": 0.6,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then gas heat and washable wallpaper. Sales collapsed.",
+      "headline": "Sales Crash",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Teacher Kay Zufall read about art projects using it.",
+      "headline": "Kay Zufall",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.6,
+          "y": 0.45,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Her brother-in-law, Joe McVicker, was in that company.",
+      "headline": "Joe McVicker",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.55,
+          "y": 0.45,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what did they do?",
+      "headline": "What did they do?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In nineteen fifty six, the cleaner became a toy. Play-Doh.",
+      "headline": "Toy Since 1956",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        },
+        {
+          "photo": 3,
+          "x": 0.55,
+          "y": 0.5,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow Along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

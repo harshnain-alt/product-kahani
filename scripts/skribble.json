@@ -1,0 +1,207 @@
+{
+  "title": "The Comet Skribble Sneaker Hides a Solar System Underneath",
+  "description": "Comet Skribble pays tribute to the childhood days when every notebook was your canvas. Flip it over and there is a whole solar system on the sole.",
+  "hashtags": [
+    "ProductKahani",
+    "CometSkribble",
+    "HomegrownBrands",
+    "SneakerStory",
+    "MadeInIndia"
+  ],
+  "scenes": [
+    {
+      "say": "Flip this sneaker over. Planets.",
+      "headline": "Wait, Planets?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.58,
+          "y": 0.38,
+          "zoom": 2.2
+        },
+        {
+          "photo": 4,
+          "x": 0.48,
+          "y": 0.33,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Comet Skribble, a tribute to childhood scribbles.",
+      "headline": "Childhood Mode",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.43,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Back when every notebook was your canvas.",
+      "headline": "Notebook Days",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.55,
+          "y": 0.6,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Looks hand drawn, but it is factory printed.",
+      "headline": "Not Painted",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.62,
+          "y": 0.4,
+          "zoom": 1.4
+        }
+      ],
+      "left": "Looks Drawn",
+      "right": "Factory Print"
+    },
+    {
+      "say": "Even the star patch is one big scribble.",
+      "headline": "Shooting Star",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.43,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Tiny stars and planets hide in the doodles.",
+      "headline": "Spot Them",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.74,
+          "y": 0.34,
+          "zoom": 2.6
+        },
+        {
+          "photo": 2,
+          "x": 0.37,
+          "y": 0.39,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what is under the sole?",
+      "headline": "What's Underneath?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A whole solar system. The sky was never the limit.",
+      "headline": "Sky's No Limit",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.48,
+          "y": 0.4,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Product Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/skribble_final_lateral_1-min.jpg?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/skribble_zoom-min.png?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/skribble_splatter_2_-min.jpg?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/on_feet_1_-min.png?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Sole_2_-min.png?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/skr_extra_lacing_1-min.jpg?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-30_1-min.jpg?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/sole_zoom_2_-min.png?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/skr_back_1-min.jpg?v=1765877068",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

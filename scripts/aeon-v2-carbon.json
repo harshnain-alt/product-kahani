@@ -1,0 +1,176 @@
+{
+  "title": "The Black Sneaker With an After Dark Secret | Comet Aeon V2 Carbon",
+  "description": "Comet's Aeon V2 Carbon looks plain black in daylight, but it changes after sunset. Here is the story hidden in its mesh.",
+  "hashtags": [
+    "comet",
+    "sneakers",
+    "homegrownbrands",
+    "productkahani",
+    "indiansneakers"
+  ],
+  "scenes": [
+    {
+      "say": "This black shoe hides a secret for after dark.",
+      "headline": "After dark",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.4,
+          "y": 0.38,
+          "zoom": 2.2
+        },
+        {
+          "photo": 2,
+          "x": 0.25,
+          "y": 0.47,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Carbon by Comet, built on the Aeon V2.",
+      "headline": "Aeon V2 Carbon",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Its waffle outsole borrows from classic runners and trainers.",
+      "headline": "Waffle outsole",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.3,
+          "y": 0.6,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Premium suede sits over breathable mesh.",
+      "headline": "Two textures",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "Premium suede",
+      "right": "Airy mesh"
+    },
+    {
+      "say": "Plush EVA foam, and featherlight all day long.",
+      "headline": "Featherlight",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.55,
+          "y": 0.55,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what happens after the sun sets?",
+      "headline": "What happens at night?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Reflective threads woven in. Subtle by day, striking at night.",
+      "headline": "Reflective threads",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.24,
+          "y": 0.54,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Product Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/FINAL_LATERAL.jpg?v=1785413412",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Front_Zoom_4cee7bf0-87fc-4855-82c6-d97a52a44434.jpg?v=1785413412",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Front_3_4_a3d62e3a-e47b-4317-9481-1db5c56aef5e.jpg?v=1785413412",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-6_e3a10256-c104-4209-94dc-9f598a16aaef.jpg?v=1785501204",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Angle_1_bc6253e9-5958-45f1-8be4-6446c9fe0233.jpg?v=1785413412",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Angle_2_a90ef934-ae19-49bd-8c9c-40db8aff08bb.jpg?v=1785413412",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Back_3_4.jpg?v=1785413413",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

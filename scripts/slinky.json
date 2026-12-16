@@ -1,0 +1,154 @@
+{
+  "title": "The spring that fell off a shelf and walked",
+  "description": "In 1943 Richard James saw a falling spring step instead of drop. A year of steel wire tests later, a Philadelphia ramp did the rest.",
+  "hashtags": [
+    "ProductKahani",
+    "Slinky",
+    "ToyHistory",
+    "ProductStory",
+    "Inventors"
+  ],
+  "scenes": [
+    {
+      "say": "A spring fell off a shelf and walked.",
+      "headline": "It walked?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.75,
+          "y": 0.6,
+          "zoom": 2.2
+        },
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.75,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In 1943, engineer Richard James saw it happen.",
+      "headline": "Richard James",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "He told his wife Betty he could make it walk.",
+      "headline": "Make it walk",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.65,
+          "y": 0.6,
+          "zoom": 1.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A year of testing different steel wire followed.",
+      "headline": "Right tension",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Toy stores? Not interested.",
+      "headline": "Doors shut",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So did anyone want it?",
+      "headline": "So, did anyone buy it?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then a Philadelphia store gave them a ramp.",
+      "headline": "Nov 1945",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.25,
+          "y": 0.45,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The first four hundred sold in ninety minutes.",
+      "headline": "400 in 90 min",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

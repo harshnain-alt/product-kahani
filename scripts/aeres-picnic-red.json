@@ -1,0 +1,198 @@
+{
+  "title": "Three Bees Hiding on One Shoe: Comet Aeres Picnic Red",
+  "description": "A sneaker inspired by childhood picnics, mango with chilli and endless summer afternoons. Find the three bees hiding on it.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "HomegrownBrands",
+    "SneakerStory",
+    "MadeInIndia"
+  ],
+  "scenes": [
+    {
+      "say": "Three tiny bees are hiding on this shoe.",
+      "headline": "Spot them?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.31,
+          "y": 0.37,
+          "zoom": 2.4
+        },
+        {
+          "photo": 7,
+          "x": 0.59,
+          "y": 0.55,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Comet's Aeres Picnic, an ode to childhood picnics.",
+      "headline": "Designer Special",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        },
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "That gingham tongue? A picnic blanket spilling out.",
+      "headline": "Detachable",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.6,
+          "y": 0.38,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Basket weave outside, gingham lining inside.",
+      "headline": "Woven basket",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.4
+        }
+      ],
+      "left": "Basket weave",
+      "right": "Gingham lining"
+    },
+    {
+      "say": "The yellow star? Mango dusted with chilli powder.",
+      "headline": "Mango chilli",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.4,
+          "y": 0.5,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why the bees?",
+      "headline": "Why the bees?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A nod to nature, trailing tongue to footbed to heel.",
+      "headline": "Bee trail",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.2,
+          "y": 0.5,
+          "zoom": 2.2
+        },
+        {
+          "photo": 1,
+          "x": 0.31,
+          "y": 0.37,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/PDP_picnic_red_flap__1.jpg?v=1782128944",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/PDP_picnic_blue_flap_top.jpg?v=1782113159",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/OnFeet3_223f95b0-76ad-4dad-bc5f-4e5292ca0b59.jpg?v=1781095625",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/OnFeet_1.jpg?v=1781095626",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Untitled-1_70bd7e30-fefe-4ed7-9b1f-9514e400edc2.jpg?v=1782113158",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/PDP_picnic_red_flap_back_6fce3041-70d1-46d8-baf7-de594b01e8c3.jpg?v=1782113159",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/PDP_both_picnic_red_wo_flap_top_copy_e620c6f7-8b2f-4c1c-9773-1795a9b8bc95.jpg?v=1782113159",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/PDP_both_picnic_red_wo_flap_top_back_both_copy_7ee836d4-c739-4605-9750-8ce01e19f7a4.jpg?v=1782113159",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Open_Box_1.jpg?v=1781175306",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

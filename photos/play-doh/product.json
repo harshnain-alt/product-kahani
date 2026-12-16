@@ -1,0 +1,38 @@
+{
+  "title": "Play-Doh",
+  "brandName": "Play-Doh",
+  "url": "https://en.wikipedia.org/wiki/Play-Doh",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "It was first made in Cincinnati, Ohio, in the 1930s as a wallpaper cleaner. Homes were heated with coal, and the putty lifted the soot off wallpaper. Then homes moved to natural gas, washable vinyl wallpaper arrived, and demand for the cleaner collapsed. Kay Zufall, a nursery school teacher, had read about making art projects with the wallpaper putty. Her brother-in-law Joe McVicker was in the company that made it. In 1956 it was relaunched as a toy, Play-Doh.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Betsy Weber from Brooklyn, NY, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=161814154"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4938488576449913,
+      "creator": "Michael Pollak",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=161814157"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 0.7502206531332745,
+      "creator": "Letstown",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=151713866"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.3364779874213837,
+      "creator": "istolethetv",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=106649568"
+    }
+  ]
+}

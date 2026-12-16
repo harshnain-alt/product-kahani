@@ -1,0 +1,59 @@
+{
+  "title": "Polaroid",
+  "brandName": "Polaroid",
+  "url": "https://en.wikipedia.org/wiki/Edwin_H._Land",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "On a family vacation in Santa Fe, Edwin Land took a picture of his three year old daughter Jennifer. She asked why she could not see the picture straight away. Within an hour he already had the idea for an instant film camera. The Polaroid instant camera went on sale in 1948, and made it possible to take and develop a picture in about one minute or less. The first 57 cameras were put on sale in a Boston department store before Christmas 1948.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 0.75,
+      "creator": "Michael Gatchell",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=21853208"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.0493827160493827,
+      "creator": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=150903006"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 0.995118549511855,
+      "creator": "Moki8",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/186110630"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 0.989522700814901,
+      "creator": "Martin Taylor from San Francisco, CA, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=21840383"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Robert Taylor from Stirling, ON, Canada",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=81782267"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.4886164623467601,
+      "creator": "Photographer: John Broomfield",
+      "license": "CC BY 4.0",
+      "source": "https://collections.museumsvictoria.com.au/items/389064"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 1.6699410609037328,
+      "creator": "Photographer: John Broomfield",
+      "license": "CC BY 4.0",
+      "source": "https://collections.museumsvictoria.com.au/items/389064"
+    }
+  ]
+}

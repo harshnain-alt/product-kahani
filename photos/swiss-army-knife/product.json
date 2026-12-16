@@ -1,0 +1,59 @@
+{
+  "title": "Swiss Army Knife",
+  "brandName": "Victorinox",
+  "url": "https://en.wikipedia.org/wiki/Swiss_Army_knife",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "The first knives for the Swiss army were not made in Switzerland. In 1891 no Swiss company could make enough, so the first 15,000 were ordered from Solingen, Germany. Karl Elsener, who made surgical equipment in Switzerland, decided to make them at home and came close to bankruptcy. In 1896 he developed a better knife with tools on both sides of the handle held by the same spring. It was patented on 12 June 1897, with a second smaller blade and a corkscrew. The Swiss military never commissioned that knife, but it sold around the world and saved his company. The name 'Swiss Army knife' came from American soldiers after the Second World War, who used it instead of the German word Offiziersmesser.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/6111367/swiss-army-knife-location-unknown-03252017"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/6112110/swiss-army-knife-location-unknown-03162017"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.3333333333333333,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/6112852/photo-image-white-background-public-domain-red"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 0.6708760852407262,
+      "creator": "Photographer: Jon Augier",
+      "license": "CC BY 4.0",
+      "source": "https://collections.museumsvictoria.com.au/items/398268"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.3333333333333333,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/6113428/swiss-army-knife-location-unknown-03112017"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 0.6548536209553159,
+      "creator": "Photographer: Jon Augier",
+      "license": "CC BY 4.0",
+      "source": "https://collections.museumsvictoria.com.au/items/398268"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 0.7391304347826086,
+      "creator": "Photographer: Jon Augier",
+      "license": "CC BY 4.0",
+      "source": "https://collections.museumsvictoria.com.au/items/398268"
+    }
+  ]
+}

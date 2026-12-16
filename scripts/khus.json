@@ -1,0 +1,187 @@
+{
+  "title": "Comet KHUS: The Sneaker Dipped Like a Khus Gola",
+  "description": "A white sneaker that's a tribute to the classic khus gola. Cool, green, a little savoury, and dyed by hand one at a time.",
+  "hashtags": [
+    "ProductKahani",
+    "CometKhus",
+    "HomegrownBrands",
+    "SneakerStory",
+    "MadeInIndia"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker was dipped like a gola.",
+      "headline": "Dipped?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.62,
+          "y": 0.45,
+          "zoom": 2.2
+        },
+        {
+          "photo": 0,
+          "x": 0.4,
+          "y": 0.46,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It's a tribute to the khus gola.",
+      "headline": "Khus Gola",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.48,
+          "y": 0.47,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Cool, green, a little savoury.",
+      "headline": "Icy Green",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.61,
+          "y": 0.55,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A crisp green star on the side.",
+      "headline": "Green Star",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.24,
+          "y": 0.39,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Chunky laces, pure syrup energy.",
+      "headline": "Rope Laces",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.48,
+          "y": 0.4,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Rainbow stained lips? There's a whole range.",
+      "headline": "Five Flavours",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So how does white turn khus green?",
+      "headline": "How does white go green?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A white X Lows, dipped in khus green, just like a gola.",
+      "headline": "White, then dipped",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 2.2
+        },
+        {
+          "photo": 1,
+          "x": 0.6,
+          "y": 0.5,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow Along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.48,
+          "y": 0.47,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/gola_pdp1-min.jpg?v=1724328327",
+      "width": 3684,
+      "height": 5004
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/gola_pdp_zoom_1-min.jpg?v=1724328327",
+      "width": 3684,
+      "height": 5004
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/gola_pdp_34-min_20668985-5fa6-4eb9-a9d2-f1d1d704e70d.jpg?v=1724328326",
+      "width": 3684,
+      "height": 5004
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/gola_pdp_options-min_cded5278-4fff-4b4a-99ec-762b634ca8ef.jpg?v=1724328327",
+      "width": 3684,
+      "height": 5004
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/gola_pdp_on_feet_1-min.jpg?v=1724328326",
+      "width": 3684,
+      "height": 5004
+    }
+  ]
+}

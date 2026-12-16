@@ -1,0 +1,217 @@
+{
+  "title": "The Duck Takeover Hiding in Comet's Get Duck'd",
+  "description": "A rubber ducky quit its boring life to make the world weirder, and these X Lows carry the story. Spot every duck hidden on this pair.",
+  "hashtags": [
+    "ProductKahani",
+    "Comet",
+    "GetDuckd",
+    "Sneakers",
+    "HomegrownBrands"
+  ],
+  "scenes": [
+    {
+      "say": "Ducks are hiding all over this shoe.",
+      "headline": "Duck alert",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.23,
+          "y": 0.45,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.7,
+          "y": 0.72,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "This is Comet's Get Duck'd, a rubber ducky tribute.",
+      "headline": "Get Duck'd",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The ducky quit its boring nine to five.",
+      "headline": "Bye bye desk job",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Now it makes life weirder and louder.",
+      "headline": "Mission weird",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Loud yellow meets deep blue.",
+      "headline": "Colour clash",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.4,
+          "zoom": 1.1
+        }
+      ],
+      "left": "Loud yellow",
+      "right": "Deep blue"
+    },
+    {
+      "say": "Plus a bold red shooting star.",
+      "headline": "Star power",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.49,
+          "y": 0.52,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "And a tiny duck dangles from the laces.",
+      "headline": "Lace buddy",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.43,
+          "y": 0.45,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "But where is the rest of the gang?",
+      "headline": "Where's the gang?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Right under your feet. The insole is full of ducks.",
+      "headline": "Ducks underfoot",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.23,
+          "y": 0.45,
+          "zoom": 2.2
+        },
+        {
+          "photo": 3,
+          "x": 0.45,
+          "y": 0.35,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/the_vault.jpg?v=1779171037",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/2_1_0d3eeb4b-e863-49c5-9f69-2f10b1b4d9ca.jpg?v=1778862166",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_1.jpg?v=1778862167",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/On_Feet_16.jpg?v=1779105452",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/4_2.jpg?v=1778862166",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/5_763b2dfb-47ff-4ef5-b9d6-bf45c52689fc.jpg?v=1778862166",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/On_Feet_3_2_4c2289fd-4b70-48fd-a7d5-ae75eb607e2b.jpg?v=1779105451",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/6_1ba9ef1d-7f7a-4167-b0a0-f19f8daf2a48.jpg?v=1778862166",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

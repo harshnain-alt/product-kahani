@@ -1,0 +1,160 @@
+{
+  "title": "The Tiny Hole in Your Bic Cristal Cap Is No Accident",
+  "description": "The world's bestselling pen hides two tiny holes with a real purpose. Here is the story of the Bic Cristal, from 1950 to the Museum of Modern Art.",
+  "hashtags": [
+    "ProductKahani",
+    "BicCristal",
+    "DesignStory",
+    "HiddenDetails",
+    "Shorts"
+  ],
+  "scenes": [
+    {
+      "say": "This cap hole is no accident.",
+      "headline": "Look closer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.75,
+          "y": 0.26,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.84,
+          "y": 0.42,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The Bic Cristal arrived in December 1950.",
+      "headline": "Since 1950",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.25,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "World's bestselling pen, hundred billion sold by 2006.",
+      "headline": "100 billion",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.25,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Six sides, copied from a plain pencil.",
+      "headline": "Pencil shape",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.33,
+          "y": 0.24,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "New York's Museum of Modern Art even keeps one.",
+      "headline": "Museum piece",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.25,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A second barrel hole keeps air pressure equal.",
+      "headline": "Hole number two",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.36,
+          "y": 0.23,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why the cap hole?",
+      "headline": "Why the cap hole?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Added in 1991 to cut suffocation risk if inhaled.",
+      "headline": "Safety since 1991",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.73,
+          "y": 0.34,
+          "zoom": 2.2
+        },
+        {
+          "photo": 0,
+          "x": 0.8,
+          "y": 0.27,
+          "zoom": 2.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow for more",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.25,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

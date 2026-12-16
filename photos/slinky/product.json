@@ -1,0 +1,38 @@
+{
+  "title": "Slinky",
+  "brandName": "Slinky",
+  "url": "https://en.wikipedia.org/wiki/Slinky",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "In 1943 Richard James, an American naval engineer, saw a spring get knocked off a shelf and 'step' downwards instead of just falling. He told his wife Betty that with the right steel and the right tension he could make it walk. He tested different steel wire for about a year. Toy stores were not interested at first. In November 1945 a department store in Philadelphia let them demonstrate it on a ramp. The first 400 sold in 90 minutes, for one dollar each.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Nicholas Garofalo",
+      "license": "CC0",
+      "source": "https://wordpress.org/photos/photo/90620ed2b2/"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "Fitrah 9131",
+      "license": "CC BY 4.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=167195134"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.471264367816092,
+      "creator": "libraryofcongress",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/6311475/slinky-toy"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "cogdogblog",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=57009067"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Post-it",
+  "brandName": "3M",
+  "url": "https://en.wikipedia.org/wiki/Post-it_note",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "In 1968 Spencer Silver, a scientist at 3M, tried to make a super strong adhesive. He got the opposite: a weak one that sticks lightly and peels off cleanly. For five years he promoted it inside the company as a 'solution without a problem' and nobody wanted it. In 1974 a colleague, Arthur Fry, used it to hold the bookmark in his hymn book. The famous yellow colour was chosen by chance: it was the scrap paper available in the lab next door.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.5070921985815602,
+      "creator": "Paul Williams",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203591987"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.5151515151515151,
+      "creator": "Dean Hochman",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=97367762"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "TANNMY NAISZE Wanguo",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=148865838"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.3821138211382114,
+      "creator": "Dean Hochman from Overland Park, Kansas, U.S.",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=79022564"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 0.8324324324324325,
+      "creator": "Dean Hochman",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=131950584"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.5017667844522968,
+      "creator": "cogdogblog",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=57007386"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "TANNMY NAISZE Wanguo",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=148865841"
+    }
+  ]
+}

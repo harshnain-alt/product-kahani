@@ -1,0 +1,203 @@
+{
+  "title": "The Sneaker With a Ludo Dice Hanging Off It",
+  "description": "Comet Ludo turns the childhood board game into a pair of sneakers. Spot the four player colours, then find the tiny dice hanging off the laces.",
+  "hashtags": [
+    "CometLudo",
+    "ProductKahani",
+    "HomegrownBrands",
+    "SneakerStory",
+    "MadeInIndia"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker hides a tiny game piece.",
+      "headline": "Look Closer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.76,
+          "y": 0.63,
+          "zoom": 2.4
+        },
+        {
+          "photo": 0,
+          "x": 0.46,
+          "y": 0.47,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Comet Ludo, a love letter to childhood Ludo.",
+      "headline": "Comet Ludo",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.47,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Red, green, yellow, blue. All four players, one shoe.",
+      "headline": "Four Players",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.1
+        }
+      ],
+      "left": "Red, Green",
+      "right": "Yellow, Blue"
+    },
+    {
+      "say": "Flip it, and the sole goes full green.",
+      "headline": "Green Base",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.6,
+          "y": 0.6,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Plus a spare pair of laces.",
+      "headline": "Spare Laces",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.3,
+          "y": 0.62,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Wear it, and be that fearless kid again.",
+      "headline": "Fearless Kid",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.3
+        },
+        {
+          "photo": 4,
+          "x": 0.72,
+          "y": 0.6,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what's hanging off the laces?",
+      "headline": "What's hanging there?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.47,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A tiny dice. Never shy, never sorry.",
+      "headline": "Roll It",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.76,
+          "y": 0.63,
+          "zoom": 2.6
+        },
+        {
+          "photo": 2,
+          "x": 0.3,
+          "y": 0.48,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow Along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdp1-min.jpg?v=1718255837",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdp2.jpg?v=1717948184",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdp3.jpg?v=1717948184",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdp4.jpg?v=1717948184",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/pdp5.jpg?v=1717955677",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/lifestyleshots_96db24e3-290e-4b8e-8cb7-aa93d361965d.jpg?v=1717955677",
+      "width": 1080,
+      "height": 1464
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/extra_lacing_shot_min_pdp.jpg?v=1717998547",
+      "width": 1346,
+      "height": 1825
+    }
+  ]
+}

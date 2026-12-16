@@ -1,0 +1,66 @@
+{
+  "title": "Vespa",
+  "brandName": "Piaggio",
+  "url": "https://en.wikipedia.org/wiki/Vespa",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "Piaggio was an Italian company whose bomber plane factory was destroyed by bombing in the Second World War. After the war it needed something new to make. It hired Corradino D'Ascanio, an aeronautical engineer, who hated motorcycles because he found them bulky, dirty and unreliable. He put the engine beside the rear wheel and used a single steel body as the frame, like an aircraft. When Enrico Piaggio saw the prototype he said 'Sembra una vespa', which means 'It looks like a wasp'. The name stuck: Vespa is Italian for wasp, after the thick rear, narrow waist and handlebars like antennae. It launched in 1946.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.5,
+      "creator": "Ryan McGuire",
+      "license": "CC0",
+      "source": "https://stocksnap.io/photo/vespa-scooter-CEB264774C"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Iamthestig",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=3484258"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Aethonatic",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=190449557"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.163323782234957,
+      "creator": "Rastaman3000",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=7008004"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 0.8325171400587659,
+      "creator": "Pedro Ribeiro Simões from Lisboa, Portugal",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=14886962"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.4938488576449913,
+      "creator": "褒忠國中 雲端網",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=152161622"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Nilo Velez",
+      "license": "CC0",
+      "source": "https://wordpress.org/photos/photo/426634103b/"
+    },
+    {
+      "file": "7.jpg",
+      "ratio": 1.295731707317073,
+      "creator": "Daderot",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=185379161"
+    }
+  ]
+}

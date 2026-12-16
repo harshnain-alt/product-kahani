@@ -1,0 +1,154 @@
+{
+  "title": "The first Swiss Army knives were made in Germany",
+  "description": "In 1891, the first Swiss army knives were ordered from Germany. Karl Elsener set out to make them at home, and American soldiers later gave the knife its famous name.",
+  "hashtags": [
+    "productkahani",
+    "swissarmyknife",
+    "victorinox",
+    "designhistory",
+    "productstory"
+  ],
+  "scenes": [
+    {
+      "say": "The first Swiss army knives were German.",
+      "headline": "Made in Germany?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.68,
+          "y": 0.19,
+          "zoom": 2.4
+        },
+        {
+          "photo": 6,
+          "x": 0.49,
+          "y": 0.21,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In eighteen ninety one, no Swiss company could make enough.",
+      "headline": "1891",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Fifteen thousand came from Solingen, Germany.",
+      "headline": "Solingen order",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Karl Elsener made them at home, nearly going broke.",
+      "headline": "Karl Elsener",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then, tools on both sides, one spring.",
+      "headline": "The 1896 fix",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.45,
+          "y": 0.4,
+          "zoom": 1.2
+        }
+      ],
+      "left": "Both sides",
+      "right": "One spring"
+    },
+    {
+      "say": "The army never ordered it. It sold worldwide anyway.",
+      "headline": "Patented 1897",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.73,
+          "y": 0.75,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why the name?",
+      "headline": "Why Swiss Army then?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "American soldiers named it after World War Two.",
+      "headline": "Offiziersmesser",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.64,
+          "y": 0.74,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani, one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

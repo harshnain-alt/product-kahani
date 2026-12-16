@@ -1,0 +1,160 @@
+{
+  "title": "Royal Enfield Bullet: Named After a Gun Factory?",
+  "description": "The Bullet has been made nonstop since 1932, longer than any other motorcycle. Here is how it came to India and where its name comes from.",
+  "hashtags": [
+    "RoyalEnfield",
+    "Bullet",
+    "ProductKahani",
+    "MadeInChennai",
+    "MotorcycleHistory"
+  ],
+  "scenes": [
+    {
+      "say": "Its name comes from a gun factory.",
+      "headline": "Wait, guns?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.38,
+          "y": 0.82,
+          "zoom": 2.2
+        },
+        {
+          "photo": 1,
+          "x": 0.52,
+          "y": 0.74,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Made nonstop since 1932, longer than any motorcycle.",
+      "headline": "Since 1932",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In 1949, India's Army ordered them for border patrol.",
+      "headline": "Border patrol",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.55,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So the company planned a Madras factory.",
+      "headline": "Madras calling",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "From 1955, English kits got assembled here.",
+      "headline": "Kits from England",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.4
+        },
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.4,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Soon Chennai built whole bikes. Still does.",
+      "headline": "Made in Chennai",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why the gun name?",
+      "headline": "Why a gun name?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Its makers once worked for the Royal Small Arms Factory.",
+      "headline": "Enfield, London",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.47,
+          "y": 0.34,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani, one product story a day.",
+      "headline": "Follow along",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

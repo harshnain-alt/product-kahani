@@ -93,11 +93,11 @@ async function main() {
   const serveUrl = await bundle({ entryPoint: path.resolve("src/index.jsx") });
   const composition = await selectComposition({ serveUrl, id: "Short", inputProps });
   const raw = `${gen}/raw.mp4`;
-  let shown = 0;
+  let percent = 0;
   await renderMedia({
     composition, serveUrl, inputProps, codec: "h264", crf: 18, outputLocation: raw,
     onProgress: ({ progress }) => {
-      if (progress * 100 >= shown + 25) console.log(`  rendering ${(shown += 25)}%`);
+      if (progress * 100 >= percent + 25) console.log(`  rendering ${(percent += 25)}%`);
     },
   });
   await renderStill({ composition, serveUrl, inputProps, frame: 40, output: `output/${slug}.png` });
@@ -114,7 +114,12 @@ async function main() {
   if (!info.streams.some((s) => s.codec_type === "audio")) throw new Error("Final video has no sound");
   if (secs < 12 || secs > 60) throw new Error(`Final video is ${secs.toFixed(1)}s, expected 12 to 60`);
   const tags = (script.hashtags ?? []).map((h) => `#${h.replace(/[^\p{L}\p{N}]/gu, "")}`).join(" ");
-  fs.writeFileSync(`output/${slug}.txt`, `${script.title}\n\n${script.description}\n\nProduct and visuals: ${maker}, ${product.url}\n${brand.name} is an independent page.${product.brandName ? "" : " Photos used with permission."}\n\n${tags} #shorts\n`);
+  // Openly licensed photos must name their photographer and licence. Only the ones shown are listed.
+  const shown = [...new Set(scenes.flatMap((s) => s.shots.map((x) => x.photo)))].map((n) => product.photos[n]);
+  const about = product.facts
+    ? `Read more: ${product.url}\nPhotos, cropped and recoloured: ${shown.map((p) => `${p.creator}, ${p.license}, ${p.source}`).join(" | ")}\n${brand.name} is an independent page, not connected to ${maker}.`
+    : `Product and visuals: ${maker}, ${product.url}\n${brand.name} is an independent page.${product.brandName ? "" : " Photos used with permission."}`;
+  fs.writeFileSync(`output/${slug}.txt`, `${script.title}\n\n${script.description}\n\n${about}\n\n${tags} #shorts\n`);
   done("checked", `1080x1920, ${secs.toFixed(1)}s, has sound`);
   console.log(`→ ${out}`);
 }

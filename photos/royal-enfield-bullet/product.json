@@ -1,0 +1,66 @@
+{
+  "title": "Royal Enfield Bullet",
+  "brandName": "Royal Enfield",
+  "url": "https://en.wikipedia.org/wiki/Royal_Enfield_Bullet",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "The Bullet has the longest production run of any motorcycle, continuously made since 1932. The names Royal Enfield and Bullet come from a gun factory connection, not from one particular gun: the British company had been a subcontractor to the Royal Small Arms Factory in Enfield, London. In 1949 the Indian Army ordered Bullets for border patrol, and the company decided to open a factory in Madras. In 1955 the bikes came from England as kits for assembly in India, and soon the Indian factory was building complete motorcycles itself. It is still made in Chennai today.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "Thruxton",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=5473799"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "Thruxton",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=5474411"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.5454545454545454,
+      "creator": "Ranit Sanyal",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=71279887"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "Vaikoovery",
+      "license": "CC BY 3.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=17754596"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "Steve Glover",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=136426052"
+    },
+    {
+      "file": "5.jpg",
+      "ratio": 1.5097690941385435,
+      "creator": "SG2012",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=58388759"
+    },
+    {
+      "file": "6.jpg",
+      "ratio": 1.5,
+      "creator": "Ashish kant tatla",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=24933735"
+    },
+    {
+      "file": "7.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "User:TenSafeFrogs",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=19748680"
+    }
+  ]
+}

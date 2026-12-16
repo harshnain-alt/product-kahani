@@ -1,0 +1,201 @@
+{
+  "title": "The Red Laces on These Holi Shoes Are About One Friend",
+  "description": "Comet's Splatter turns a Holi morning into a sneaker. The red laces are a nod to that one friend who took the festival way too seriously.",
+  "hashtags": [
+    "ProductKahani",
+    "Holi",
+    "Sneakers",
+    "HomegrownBrands",
+    "Comet"
+  ],
+  "scenes": [
+    {
+      "say": "These red laces are about one specific friend.",
+      "headline": "Red laces",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.85,
+          "y": 0.65,
+          "zoom": 2.2
+        },
+        {
+          "photo": 2,
+          "x": 0.56,
+          "y": 0.44,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Comet Splatter is a tribute to Holi.",
+      "headline": "Holi, on a shoe",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A calm white canvas, about to be ambushed.",
+      "headline": "Calm before",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then splashes of red, blue and green.",
+      "headline": "Splash zone",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.55,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Like stained clothes worn as badges of honour.",
+      "headline": "Badges of honour",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.72,
+          "y": 0.62,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Red laces up top, red sole below.",
+      "headline": "Matching red",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "Red laces",
+      "right": "Red sole"
+    },
+    {
+      "say": "So why all that red?",
+      "headline": "Why all that red?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "For that friend who took Holi way too seriously.",
+      "headline": "Zero mercy",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.56,
+          "y": 0.44,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Product Kahani",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ],
+  "photos": [
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/Artboard_1_4_-min.jpg?v=1740995208",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/8-min.jpg?v=1740995208",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/7-min.jpg?v=1740995208",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/6_1_-min_736cfc0e-80fa-4e7e-86a9-f21b78275f16.jpg?v=1741061727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/on_feet-min_5cb2126c-12d8-4631-93f2-475e39e034a3.jpg?v=1741061727",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/2_1_-min_c1bfe839-2199-4fc0-98c8-6bba8e157120.jpg?v=1741061723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/5_1_-min_810fcae4-c0aa-4ddc-8a59-cf6e787ba006.jpg?v=1741061723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/3_1_-min_d7be9858-7054-42b8-8360-f5f384fc0659.jpg?v=1741061723",
+      "width": 3684,
+      "height": 4995
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0738/5559/8899/files/4_1_-min_b85a46c4-c7fc-4a1d-8f4e-9652f60c3665.jpg?v=1741061723",
+      "width": 3684,
+      "height": 4995
+    }
+  ]
+}

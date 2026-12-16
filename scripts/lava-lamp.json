@@ -1,0 +1,154 @@
+{
+  "title": "The Lava Lamp Was Born From a Pub Egg Timer",
+  "description": "Edward Craven Walker saw something bubbling on a pub stove and turned it into the Astro lamp in 1963. It's still made in Poole, England, today.",
+  "hashtags": [
+    "lavalamp",
+    "productkahani",
+    "designhistory",
+    "retrodecor",
+    "storybehindtheproduct"
+  ],
+  "scenes": [
+    {
+      "say": "This lamp began with a bubbling egg timer.",
+      "headline": "Egg Timer?",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.55,
+          "y": 0.45,
+          "zoom": 2.2
+        },
+        {
+          "photo": 1,
+          "x": 0.63,
+          "y": 0.45,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet Edward Craven Walker, British entrepreneur.",
+      "headline": "The Inventor",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "First came the Astro, nineteen sixty three.",
+      "headline": "The Astro",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Still made in Poole, England, since then.",
+      "headline": "Poole, England",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It turned fifty in two thousand thirteen.",
+      "headline": "Fifty Years",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.72,
+          "y": 0.4,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "But where did the idea start?",
+      "headline": "Where did it start?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In a pub, an egg timer bubbled on the stove.",
+      "headline": "Pub Stove",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Homemade, from a cocktail shaker. Cheeky, right?",
+      "headline": "Cocktail Shaker",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "One a Day",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

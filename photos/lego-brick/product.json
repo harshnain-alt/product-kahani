@@ -1,0 +1,45 @@
+{
+  "title": "LEGO Brick",
+  "brandName": "LEGO",
+  "url": "https://en.wikipedia.org/wiki/Lego",
+  "credit": "Photo credits in description",
+  "facts": true,
+  "story": "The company began in the workshop of Ole Kirk Christiansen, a carpenter from Billund, Denmark, who made wooden toys. In 1934 it was named Lego, from the Danish phrase 'leg godt', which means 'play well'. In the early 1950s a Danish trade magazine visited the factory and wrote that plastic would never replace traditional wooden toys. The patent application for the modern brick design was filed on 28 January 1958. Bricks from 1958 still interlock with bricks made today.",
+  "photos": [
+    {
+      "file": "0.jpg",
+      "ratio": 1.4991181657848325,
+      "creator": "DammitKarissa from San Diego, California",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=92190219"
+    },
+    {
+      "file": "1.jpg",
+      "ratio": 1.4970760233918128,
+      "creator": "unknown",
+      "license": "CC0",
+      "source": "https://www.rawpixel.com/image/5903090/lego-bricks-free-public-domain-cc0-photo"
+    },
+    {
+      "file": "2.jpg",
+      "ratio": 1.5044247787610618,
+      "creator": "Nenad Stojkovic",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=168741665"
+    },
+    {
+      "file": "3.jpg",
+      "ratio": 1.5426497277676952,
+      "creator": "Windell Oskay from Sunnyvale, CA, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=28688737"
+    },
+    {
+      "file": "4.jpg",
+      "ratio": 1.3322884012539185,
+      "creator": "Bill Ward from El Cerrito, CA, USA",
+      "license": "CC BY 2.0",
+      "source": "https://commons.wikimedia.org/w/index.php?curid=27042457"
+    }
+  ]
+}

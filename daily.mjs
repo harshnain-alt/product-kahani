@@ -9,13 +9,19 @@ import { postShort } from "./lib/youtube.mjs";
 
 process.chdir(import.meta.dirname);
 const read = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
-const { brands, postAt } = read("brands.json");
+const { brands, postAt, queue = [] } = read("brands.json");
 // Every video made so far. "youtube" and "instagram" stay null until the video is posted there.
 const history = read("history.json");
 const save = () => fs.writeFileSync("history.json", `${JSON.stringify(history, null, 2)}\n`);
 const TODAY = ".cache/today.json";
 
-async function pick() {
+async function pick(failed = []) {
+  // Stories already chosen and checked go first, in order.
+  for (const item of queue) {
+    const slug = slugify(item.product);
+    if (!failed.includes(slug) && !history.some((x) => x.slug === slug) && fs.existsSync(`scripts/${slug}.json`)) return { ...item, slug };
+  }
+  // After that, look for something new.
   const allowed = brands.filter((b) => b.mayUsePhotos);
   if (!allowed.length) throw new Error("No brand in brands.json has mayUsePhotos set to true.");
   // The brand that has waited longest goes first.
@@ -30,6 +36,7 @@ async function pick() {
       .map((p) => ({ ...p, slug: slugify(p.name) }))
       .filter((p) => p.slug && p.images >= 5 && p.story.length >= 250 && !skip.test(p.name))
       .filter((p) => !fs.existsSync(`output/${p.slug}.mp4`) && !history.some((x) => x.slug === p.slug))
+      .filter((p) => !failed.includes(p.slug))
       .filter((p) => canWrite || fs.existsSync(`scripts/${p.slug}.json`))
       .sort((a, b) => b.story.length - a.story.length); // the richest story first
     if (options.length) return { brand: brand.name, product: options[0].name, slug: options[0].slug };
@@ -52,9 +59,22 @@ const [action, slugArg] = process.argv.slice(2);
 try {
   if (action === "pick") console.log(await pick());
   else if (action === "make") {
-    const today = await pick();
-    console.log(`Today: ${today.brand}, ${today.product}`);
-    execFileSync(process.execPath, ["make.mjs", today.product, `--brand=${today.brand}`], { stdio: "inherit" });
+    // If one product fails, try the next, so a single bad product cannot stop the page.
+    const failed = [];
+    let today;
+    while (!today) {
+      const next = await pick(failed);
+      console.log(`Today: ${next.brand}, ${next.product}`);
+      try {
+        execFileSync(process.execPath, ["make.mjs", next.product, ...(brands.some((b) => b.name === next.brand) ? [`--brand=${next.brand}`] : [])], { stdio: "inherit" });
+        today = next;
+      } catch {
+        fs.rmSync(`output/${next.slug}.mp4`, { force: true });
+        failed.push(next.slug);
+        console.log(`::warning::Could not make ${next.product}.`);
+        if (failed.length === 3) throw new Error("Three products failed in a row.");
+      }
+    }
     history.push({ date: new Date().toISOString().slice(0, 10), ...today, youtube: null, instagram: null });
     save();
     fs.mkdirSync(".cache", { recursive: true });
