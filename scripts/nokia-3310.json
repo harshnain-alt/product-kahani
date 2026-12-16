@@ -36,10 +36,10 @@
       "visual": "photo",
       "shots": [
         {
-          "photo": 3,
+          "photo": 4,
           "x": 0.5,
           "y": 0.5,
-          "zoom": 1.05
+          "zoom": 1
         }
       ],
       "left": "",
@@ -51,10 +51,10 @@
       "visual": "photo",
       "shots": [
         {
-          "photo": 2,
+          "photo": 4,
           "x": 0.5,
-          "y": 0.5,
-          "zoom": 1
+          "y": 0.3,
+          "zoom": 1.4
         }
       ],
       "left": "",
@@ -66,10 +66,10 @@
       "visual": "photo",
       "shots": [
         {
-          "photo": 3,
-          "x": 0.42,
-          "y": 0.72,
-          "zoom": 1.6
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.75,
+          "zoom": 1.5
         }
       ],
       "left": "",

@@ -44,7 +44,7 @@ const Cards = ({ scene, c }) => {
   const a = usePop(8, 11), b = usePop(said ? Math.round(said.start * fps) - 3 : Math.round(scene.frames * 0.45), 11);
   const card = (text, k, i) => (
     <div style={{ width: 455, height: 330, borderRadius: 34, background: i ? c.ink : c.pop, color: i ? c.pop : c.ink, border: `10px solid ${c.ink}`, boxShadow: i ? `inset 0 0 0 7px ${c.pop}` : "none", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: 18, transformOrigin: "50% 100%", opacity: Math.min(1, k * 3), transform: `perspective(900px) rotateX(${(1 - k) * 95}deg) rotate(${(i ? 2 : -2) + Math.sin(f / 9 + i) * 1.2}deg)` }}>
-      <div style={{ fontSize: text.length > 9 ? 64 : 68, lineHeight: 0.98, textAlign: "center", textTransform: "uppercase" }}>{text}</div>
+      <div style={{ fontSize: Math.min(text.length > 9 ? 64 : 68, 540 / Math.max(...text.split(" ").map((w) => w.length))), lineHeight: 0.98, textAlign: "center", textTransform: "uppercase" }}>{text}</div>
     </div>
   );
   return (
