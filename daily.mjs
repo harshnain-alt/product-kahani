@@ -5,11 +5,12 @@ import fs from "node:fs";
 import { execFileSync } from "node:child_process";
 import { listProducts, slugify } from "./lib/product.mjs";
 import { postReel } from "./lib/instagram.mjs";
+import { postShort } from "./lib/youtube.mjs";
 
 process.chdir(import.meta.dirname);
 const read = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const { brands, postAt } = read("brands.json");
-// Every video made so far. "instagram" stays null until the video is posted.
+// Every video made so far. "youtube" and "instagram" stay null until the video is posted there.
 const history = read("history.json");
 const save = () => fs.writeFileSync("history.json", `${JSON.stringify(history, null, 2)}\n`);
 const TODAY = ".cache/today.json";
@@ -54,7 +55,7 @@ try {
     const today = await pick();
     console.log(`Today: ${today.brand}, ${today.product}`);
     execFileSync(process.execPath, ["make.mjs", today.product, `--brand=${today.brand}`], { stdio: "inherit" });
-    history.push({ date: new Date().toISOString().slice(0, 10), ...today, instagram: null });
+    history.push({ date: new Date().toISOString().slice(0, 10), ...today, youtube: null, instagram: null });
     save();
     fs.mkdirSync(".cache", { recursive: true });
     fs.writeFileSync(TODAY, JSON.stringify(today));
@@ -63,19 +64,51 @@ try {
     const slug = slugArg ?? read(TODAY).slug;
     const item = history.find((p) => p.slug === slug);
     if (!item) throw new Error(`No video called ${slug} is in history.json.`);
-    if (item.instagram) throw new Error(`${item.slug} was already posted.`);
-    const token = process.env.INSTAGRAM_TOKEN;
-    if (!token) {
-      console.log("::warning::Video made but not posted: the INSTAGRAM_TOKEN secret is not set.");
+    const [title, ...rest] = fs.readFileSync(`output/${slug}.txt`, "utf8").trim().split("\n");
+    const env = process.env;
+    const places = {
+      youtube: {
+        ready: env.YOUTUBE_CLIENT_ID && env.YOUTUBE_CLIENT_SECRET && env.YOUTUBE_REFRESH_TOKEN,
+        async post() {
+          const { id, channel, privacy } = await postShort({
+            clientId: env.YOUTUBE_CLIENT_ID, clientSecret: env.YOUTUBE_CLIENT_SECRET, refreshToken: env.YOUTUBE_REFRESH_TOKEN,
+            file: `output/${slug}.mp4`, title, description: rest.join("\n").trim(),
+          });
+          if (privacy !== "public") console.log(`::warning::YouTube set this video to ${privacy}, not public.`);
+          return { id, where: `${channel}: https://youtube.com/shorts/${id}` };
+        },
+      },
+      instagram: {
+        ready: env.INSTAGRAM_TOKEN,
+        async post() {
+          const caption = [title, ...rest].join("\n").replace(" #shorts", " #reels");
+          const videoUrl = `https://raw.githubusercontent.com/${env.GITHUB_REPOSITORY}/main/output/${slug}.mp4`;
+          const { media, username } = await postReel({ token: env.INSTAGRAM_TOKEN, videoUrl, caption });
+          return { id: media, where: `@${username}` };
+        },
+      },
+    };
+    const connected = Object.keys(places).filter((p) => places[p].ready);
+    if (!connected.length) {
+      console.log("::warning::Video made but not posted: no YouTube or Instagram account is connected.");
       process.exit(0);
     }
-    const caption = fs.readFileSync(`output/${item.slug}.txt`, "utf8").replace(" #shorts", " #reels").trim();
+    const todo = connected.filter((p) => !item[p]);
+    if (!todo.length) throw new Error(`${slug} was already posted.`);
     if (!slugArg) await waitForBestTime();
-    const videoUrl = `https://raw.githubusercontent.com/${process.env.GITHUB_REPOSITORY}/main/output/${item.slug}.mp4`;
-    const { media, username } = await postReel({ token, videoUrl, caption });
-    item.instagram = media;
-    save();
-    console.log(`✓ posted ${item.slug} to @${username}`);
+    // One place failing must not stop the other.
+    const failed = [];
+    for (const p of todo) {
+      try {
+        const { id, where } = await places[p].post();
+        item[p] = id;
+        save();
+        console.log(`✓ posted ${slug} to ${p}, ${where}`);
+      } catch (e) {
+        failed.push(e.message);
+      }
+    }
+    if (failed.length) throw new Error(failed.join(" | "));
   } else throw new Error("Use: node daily.mjs make, or node daily.mjs post");
 } catch (e) {
   console.error(`✗ ${e.message}`);

@@ -7,3 +7,5 @@ public/generated/
 *.log
 .DS_Store
 archive/
+
+client_secret*.json

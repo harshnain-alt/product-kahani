@@ -60,16 +60,24 @@ Each run saves three files in `output/`: the MP4, a cover image, and a `.txt` wi
 
 1. **Pick:** the brand in `brands.json` that has waited longest, then its product with the richest story that has no video yet.
 2. **Make:** the full video, saved to `output/`.
-3. **Post:** as an Instagram Reel at 7:30 PM India time, or 8:30 PM on Saturdays. Change the times in `brands.json`.
+3. **Post:** to YouTube Shorts, and to Instagram Reels if it is connected, at 7:30 PM India time, or 8:30 PM on Saturdays. Change the times in `brands.json`.
 
-It needs two GitHub repository secrets. Neither is stored in the code.
+It uses GitHub repository secrets. None of them are stored in the code.
 
 | Secret | Why | Without it |
 |---|---|---|
-| `INSTAGRAM_TOKEN` | Posts the Reel through Instagram's official API. Needs a Creator or Business account | The video is made and saved, not posted |
+| `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN` | Post the Short through YouTube's official API | Nothing is posted to YouTube |
+| `INSTAGRAM_TOKEN` | Posts the Reel through Instagram's official API. Needs a Creator or Business account | Nothing is posted to Instagram |
 | `CLAUDE_CODE_OAUTH_TOKEN` | Writes new scripts. Create it with `claude setup-token` | Only products with a script in `scripts/` are used |
 
-To post a video that already exists, open **Actions > Daily video > Run workflow** and type its name, such as `rose-silence`.
+### Connect YouTube (once)
+
+1. In [Google Cloud](https://console.cloud.google.com), make a project and turn on **YouTube Data API v3**.
+2. Set up the OAuth consent screen as **External**, then choose **Publish app**. In testing mode the sign-in stops working after 7 days.
+3. Create an OAuth client of type **Desktop app** and download its JSON file.
+4. Run `node connect-youtube.mjs` and approve with the page's own channel. It saves the three secrets for you.
+
+To post a video that already exists, open **Actions > Daily video > Run workflow** and type its name, such as `aeres-nubra`. A video is never posted twice to the same place.
 
 To add a brand, add its Shopify store to `brands.json`. Only set `mayUsePhotos` to `true` if the brand has allowed you to use its photos.
 
@@ -83,4 +91,4 @@ Change the name, handle, voice and colours in `brand.json`. If the voice says a 
 - Rose Silence visuals and names belong to Averra.
 - Product Kahani is independent and is not run by either brand.
 - The music is original. The voice is synthetic, not a real person's.
-- No API keys are used. `.env` is in `.gitignore` in case you add one.
+- No keys are in the code. Posting keys live in GitHub secrets, and `.env` and `client_secret*.json` are in `.gitignore`.
