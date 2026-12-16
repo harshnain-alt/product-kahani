@@ -52,12 +52,13 @@ async function main() {
   fs.mkdirSync(gen, { recursive: true });
   fs.mkdirSync("output", { recursive: true });
   for (const p of product.photos) fs.copyFileSync(`${product.dir}/${p.file}`, `${gen}/${p.file}`);
-  const spoken = await Promise.all(script.scenes.map(async (s, i) => {
+  const spoken = [];
+  for (const [i, s] of script.scenes.entries()) {
     const words = await speak(s.say, { ...brand, voiceRate: script.voiceRate ?? brand.voiceRate }, `${gen}/s${i}.wav`);
     // The voice drops punctuation. Take it back from the script when the words line up.
     const written = s.say.trim().split(/\s+/);
-    return written.length === words.length ? words.map((w, n) => ({ ...w, text: written[n] })) : words;
-  }));
+    spoken.push(written.length === words.length ? words.map((w, n) => ({ ...w, text: written[n] })) : words);
+  }
   let from = 0;
   const scenes = script.scenes.map((s, i) => {
     const last = i === script.scenes.length - 1;
