@@ -5,7 +5,8 @@ A social page that makes its own videos. Type the name of a Comet sneaker and ge
 **Page:** Product Kahani, an independent page that tells the story behind products, starting with Comet sneakers
 **Audience:** Indian college students who love homegrown brands
 **Reason to follow:** one product story a day
-**Watch:** [the war story hidden in a rose perfume](output/rose-silence.mp4) and [the Mumbai taxi sneaker with a secret](output/kaali-peeli.mp4)
+**YouTube:** [@productkahani](https://www.youtube.com/@productkahani)  
+**Watch:** [The war story hidden in a rose perfume](https://youtube.com/shorts/Jba4x5ARGfk) and [Kaali Peeli: the Mumbai taxi sneaker with a secret](https://youtube.com/shorts/nImxGWSVI7Q). The MP4s are in [`output/`](output).
 
 ## Run it
 
