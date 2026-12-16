@@ -1,5 +1,6 @@
 // node make.mjs "KAALI PEELI"   -> makes a video about that shoe
 // node make.mjs            -> makes the next unmade shoe in topics.json
+// add --brand=Averra to use another brand from brands.json
 // add --script-only to stop after the script, so you can read it first
 // add --fresh to write a new script for a topic that already has one
 import fs from "node:fs";
@@ -7,7 +8,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { bundle } from "@remotion/bundler";
 import { renderMedia, renderStill, selectComposition } from "@remotion/renderer";
-import { getProduct } from "./lib/product.mjs";
+import { getProduct, slugify } from "./lib/product.mjs";
 import { getScript } from "./lib/script.mjs";
 import { speak } from "./lib/voice.mjs";
 import { BEAT, makeMusic, makePop } from "./lib/music.mjs";
@@ -17,7 +18,12 @@ const FPS = 30;
 const brand = JSON.parse(fs.readFileSync("brand.json", "utf8"));
 const args = process.argv.slice(2);
 const fresh = args.includes("--fresh");
-const slugify = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+const brandName = args.find((a) => a.startsWith("--brand="))?.slice(8);
+if (brandName) {
+  const b = JSON.parse(fs.readFileSync("brands.json", "utf8")).brands.find((x) => x.name === brandName);
+  if (!b) { console.error(`✗ ${brandName} is not in brands.json`); process.exit(1); }
+  Object.assign(brand, { store: b.store, storeName: b.name, credit: `Photos: ${b.name}`, layout: b.layout });
+}
 const began = Date.now();
 const done = (step, note) => console.log(`✓ ${step.padEnd(9)} ${note}  (${((Date.now() - began) / 1000).toFixed(0)}s)`);
 
@@ -80,7 +86,7 @@ async function main() {
     credit: product.credit ?? brand.credit,
     photoSaturation: script.photoSaturation ?? brand.photoSaturation,
     colors: { ...brand.colors, ...script.theme },
-    layout: script.layout ?? "full",
+    layout: script.layout ?? brand.layout ?? "full",
   };
   const inputProps = { brand: look, scenes, total: from };
   const serveUrl = await bundle({ entryPoint: path.resolve("src/index.jsx") });

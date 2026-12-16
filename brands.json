@@ -1,0 +1,7 @@
+{
+  "postAt": { "weekday": "19:30", "saturday": "20:30", "timezone": "Asia/Kolkata" },
+  "brands": [
+    { "name": "Comet", "store": "https://www.wearcomet.com", "mayUsePhotos": true, "layout": "full", "skip": "marvel|peanuts|naru|gift|wrap|box|lace|sock" },
+    { "name": "Averra", "store": "https://averra.in", "mayUsePhotos": true, "layout": "band", "skip": "combo|gift|set|tester|discovery" }
+  ]
+}

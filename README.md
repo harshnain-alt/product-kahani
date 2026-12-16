@@ -55,9 +55,22 @@ Each run saves three files in `output/`: the MP4, a cover image, and a `.txt` wi
 
 ## Daily schedule
 
-`.github/workflows/daily.yml` is set to run every day at 9:00 AM India time. It makes the next video in `topics.json` and commits it to `output/`. It uses the saved scripts in `scripts/`, so it needs no secrets. To add a shoe, put it in `topics.json`, run it with `--script-only`, read the script, and commit the new files.
+`.github/workflows/daily.yml` starts every evening:
 
-Uploading to YouTube is done by hand.
+1. **Pick:** the brand in `brands.json` that has waited longest, then its product with the richest story that has no video yet.
+2. **Make:** the full video, saved to `output/`.
+3. **Post:** as an Instagram Reel at 7:30 PM India time, or 8:30 PM on Saturdays. Change the times in `brands.json`.
+
+It needs two GitHub repository secrets. Neither is stored in the code.
+
+| Secret | Why | Without it |
+|---|---|---|
+| `INSTAGRAM_TOKEN` | Posts the Reel through Instagram's official API. Needs a Creator or Business account | The video is made and saved, not posted |
+| `CLAUDE_CODE_OAUTH_TOKEN` | Writes new scripts. Create it with `claude setup-token` | Only products with a script in `scripts/` are used |
+
+To post a video that already exists, open **Actions > Daily video > Run workflow** and type its name, such as `rose-silence`.
+
+To add a brand, add its Shopify store to `brands.json`. Only set `mayUsePhotos` to `true` if the brand has allowed you to use its photos.
 
 ## Make it your own page
 
