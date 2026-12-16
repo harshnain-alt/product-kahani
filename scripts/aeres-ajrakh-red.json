@@ -1,0 +1,166 @@
+{
+  "title": "This Sneaker Wears 4000 Years of Indian Craft",
+  "description": "The Comet Aeres Ajrakh Red hides an ancient art in plain sight. Here is the story stitched into every panel.",
+  "hashtags": [
+    "Comet",
+    "Ajrakh",
+    "HomegrownSneakers",
+    "ProductKahani",
+    "SneakerStory"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker wears four thousand years of history.",
+      "headline": "Not just fabric",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.3,
+          "y": 0.72,
+          "zoom": 2.4
+        },
+        {
+          "photo": 7,
+          "x": 0.6,
+          "y": 0.55,
+          "zoom": 2.2
+        },
+        {
+          "photo": 3,
+          "x": 0.3,
+          "y": 0.7,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Comet Aeres Ajrakh Red, a tribute to Indian craft.",
+      "headline": "Designer Special",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Retro court shape, vintage T toe.",
+      "headline": "Court classic",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.65,
+          "y": 0.68,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Red faux suede, cream faux leather.",
+      "headline": "Two textures",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.2
+        }
+      ],
+      "left": "Faux suede",
+      "right": "Faux leather"
+    },
+    {
+      "say": "That blue shooting star? Corduroy. Cute, na?",
+      "headline": "Corduroy star",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.6,
+          "y": 0.65,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what's this red print?",
+      "headline": "What's this print?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Pure handloom Ajrakh, naturally dyed and hand block printed.",
+      "headline": "Handloom Ajrakh",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.3,
+          "y": 0.72,
+          "zoom": 2.4
+        },
+        {
+          "photo": 5,
+          "x": 0.4,
+          "y": 0.2,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Four thousand years old, now on your feet.",
+      "headline": "Yours now",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow us",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "title": "Kaali Peeli: the Mumbai taxi sneaker with a secret",
+  "description": "Comet's Kaali Peeli is a love letter to Mumbai's black and yellow taxis. Lift the back tab and the cabbie's attitude is right there.",
+  "hashtags": [
+    "ProductKahani",
+    "CometKaaliPeeli",
+    "MumbaiTaxi",
+    "HomegrownSneakers",
+    "SneakerStory"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker hides a cabbie's favourite excuse.",
+      "headline": "Taxi secret",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.34,
+          "y": 0.46,
+          "zoom": 2.4
+        },
+        {
+          "photo": 1,
+          "x": 0.85,
+          "y": 0.47,
+          "zoom": 2.4
+        },
+        {
+          "photo": 7,
+          "x": 0.2,
+          "y": 0.54,
+          "zoom": 2.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Comet's Kaali Peeli, made only for Mumbai.",
+      "headline": "Made for Mumbai",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        },
+        {
+          "photo": 2,
+          "x": 0.35,
+          "y": 0.62,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A tribute to Mumbai's black and yellow taxis.",
+      "headline": "Black and yellow",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        },
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "On the tongue, a Comet twist on the PAL badge.",
+      "headline": "PAL badge",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.85,
+          "y": 0.47,
+          "zoom": 2.4
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "The heel has a number plate. M H zero one.",
+      "headline": "MH-01",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.34,
+          "y": 0.57,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So what's hiding under the back tab?",
+      "headline": "What's under the tab?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "For Hire on the left. And on the right? Nahi Jayenge.",
+      "headline": "Classic Mumbai",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.4
+        }
+      ],
+      "left": "For Hire",
+      "right": "Nahi Jayenge"
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow us",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

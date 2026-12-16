@@ -1,0 +1,23 @@
+{
+  "name": "Product Kahani",
+  "handle": "@productkahani",
+  "tagline": "The story behind the product",
+  "promise": "one product story a day",
+  "audience": "Indian college students who love homegrown brands",
+  "voice": "en-US-AndrewMultilingualNeural",
+  "voiceFallback": "en-US-AndrewNeural",
+  "voiceRate": "+6%",
+  "store": "https://www.wearcomet.com",
+  "storeName": "Comet",
+  "credit": "Photos: Comet",
+  "colors": {
+    "ink": "#15131A",
+    "paper": "#FFFFFF",
+    "pop": "#F3D98B",
+    "lace": "#D9534A"
+  },
+  "photoSaturation": 0.62,
+  "pronounce": {
+    "Nahi Jayenge": "नहीं जाएंगे"
+  }
+}

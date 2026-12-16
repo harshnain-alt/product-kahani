@@ -1,0 +1,21 @@
+{
+  "name": "product-kahani",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One command in, one finished 9:16 short out.",
+  "scripts": {
+    "make": "node make.mjs",
+    "studio": "remotion studio src/index.jsx"
+  },
+  "dependencies": {
+    "@remotion/bundler": "^4.0.550",
+    "@remotion/cli": "^4.0.550",
+    "@remotion/google-fonts": "^4.0.550",
+    "@remotion/renderer": "^4.0.550",
+    "msedge-tts": "^2.1.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.550"
+  }
+}

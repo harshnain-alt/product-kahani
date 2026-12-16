@@ -1,0 +1,163 @@
+{
+  "title": "This Comet sneaker is secretly a postcard from Sohra",
+  "description": "The Comet Aeres Sohra carries a whole landscape in its colours. Spot the hills and waterfalls, then check the box.",
+  "hashtags": [
+    "ProductKahani",
+    "cometsneakers",
+    "homegrownsneakers",
+    "sneakerstory",
+    "meghalaya"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker is secretly a postcard.",
+      "headline": "Look closer",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.61,
+          "y": 0.74,
+          "zoom": 2
+        },
+        {
+          "photo": 2,
+          "x": 0.42,
+          "y": 0.49,
+          "zoom": 2.4
+        },
+        {
+          "photo": 8,
+          "x": 0.49,
+          "y": 0.42,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet the Comet Aeres Sohra, retro court with a T-toe.",
+      "headline": "Retro court",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.52,
+          "y": 0.49,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Part of Postcards from Comet, inspired by Indian places.",
+      "headline": "Designer Special",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.4,
+          "y": 0.55,
+          "zoom": 1.1
+        },
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Those greens? Sohra's rolling hills and lush landscape.",
+      "headline": "Meghalaya greens",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.45,
+          "zoom": 1.6
+        },
+        {
+          "photo": 3,
+          "x": 0.36,
+          "y": 0.68,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "And that sky blue streak? Cascading waterfalls.",
+      "headline": "Waterfall blue",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.3,
+          "y": 0.52,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why call it a postcard?",
+      "headline": "Why a postcard?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Check the box. Hills, sun, trees, painted like a postcard.",
+      "headline": "It's on the box",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.6
+        },
+        {
+          "photo": 9,
+          "x": 0.49,
+          "y": 0.43,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow us",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

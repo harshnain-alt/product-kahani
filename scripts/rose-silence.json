@@ -1,0 +1,175 @@
+{
+  "title": "The war story hidden in a rose perfume",
+  "description": "Soldiers had a name for the nurses who saved them in World War One. A century later, that name became a perfume, and that perfume inspired this one.",
+  "hashtags": [
+    "ProductKahani",
+    "PerfumeStory",
+    "RoseSilence",
+    "Averra",
+    "StoryBehindTheProduct"
+  ],
+  "layout": "band",
+  "mood": "soft",
+  "voiceRate": "-2%",
+  "photoSaturation": 0.8,
+  "theme": {
+    "ink": "#1F070C",
+    "pop": "#F4C9D3",
+    "lace": "#C8324A"
+  },
+  "scenes": [
+    {
+      "say": "This perfume's story begins in a war.",
+      "headline": "A war story",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.14,
+          "y": 0.5,
+          "zoom": 1.7
+        },
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "In World War One, nurses saved thousands of lives on the front lines.",
+      "headline": "1914 to 1918",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Soldiers called them the Roses of No Man's Land.",
+      "headline": "Their name",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.88,
+          "y": 0.28,
+          "zoom": 2.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "A century later, a perfume was made to honour them.",
+      "headline": "A century later",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "That scent inspired this one. Rose Silence, by Averra.",
+      "headline": "Rose Silence",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.02
+        },
+        {
+          "photo": 4,
+          "x": 0.5,
+          "y": 0.58,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It opens with airy rose petals.",
+      "headline": "Airy petals",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.5,
+          "y": 0.4,
+          "zoom": 1.02
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Then comes a fresh, green heart.",
+      "headline": "Green heart",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.8,
+          "y": 0.28,
+          "zoom": 1.5
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "And it fades into soft musk. Quiet, like its name.",
+      "headline": "Soft musk",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.35,
+          "y": 0.35,
+          "zoom": 1.3
+        },
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow us",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

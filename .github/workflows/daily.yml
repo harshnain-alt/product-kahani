@@ -1,0 +1,32 @@
+name: Daily short
+
+on:
+  schedule:
+    - cron: "30 3 * * *" # 9:00 AM in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: npm ci
+      - run: npx remotion browser ensure
+      - name: Make the next video in topics.json
+        run: node make.mjs
+      - name: Save the video to output/
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add output
+          git commit -m "Add today's short"
+          git push

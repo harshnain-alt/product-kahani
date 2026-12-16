@@ -1,0 +1,172 @@
+{
+  "title": "The Comet Aeres ZIRO is secretly a postcard",
+  "description": "A retro court low top that carries a whole valley on it. The hidden story of the Comet Aeres ZIRO from the Postcards from Comet collection.",
+  "hashtags": [
+    "comet",
+    "sneakers",
+    "homegrownsneakers",
+    "indiansneakers",
+    "ProductKahani"
+  ],
+  "scenes": [
+    {
+      "say": "This sneaker is secretly a postcard.",
+      "headline": "Wearable postcard",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.6,
+          "zoom": 2.2
+        },
+        {
+          "photo": 0,
+          "x": 0.55,
+          "y": 0.53,
+          "zoom": 2.4
+        },
+        {
+          "photo": 2,
+          "x": 0.42,
+          "y": 0.55,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Comet's Aeres ZIRO, a retro court low top.",
+      "headline": "Aeres ZIRO",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.05
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Vintage T toe, pure court roots.",
+      "headline": "Old school toe",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.75,
+          "y": 0.57,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Crisp white base, sky blue shooting star.",
+      "headline": "Shooting star",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.58,
+          "zoom": 1.6
+        },
+        {
+          "photo": 7,
+          "x": 0.45,
+          "y": 0.58,
+          "zoom": 1.8
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Plus hints of lemon yellow and orange.",
+      "headline": "Whimsy mode",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.6,
+          "y": 0.4,
+          "zoom": 1.3
+        }
+      ],
+      "left": "Lemon tongue",
+      "right": "Orange heel"
+    },
+    {
+      "say": "So why call it a postcard?",
+      "headline": "Why a postcard?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 9,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It's from Postcards from Comet, inspired by Ziro valley.",
+      "headline": "Ziro valley",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.42,
+          "y": 0.55,
+          "zoom": 1.6
+        },
+        {
+          "photo": 9,
+          "x": 0.75,
+          "y": 0.43,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Open skies and green stretches, right on the box.",
+      "headline": "Sky meets green",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.4,
+          "y": 0.5,
+          "zoom": 2.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow us",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "title": "The shooting star hidden on the Comet Aeres Nubra",
+  "description": "A white shooting star across earthy browns, inspired by Nubra in Ladakh. Here's the postcard hiding on this homegrown sneaker.",
+  "hashtags": [
+    "ProductKahani",
+    "CometShoes",
+    "IndianSneakers",
+    "SneakerStory",
+    "Ladakh"
+  ],
+  "scenes": [
+    {
+      "say": "There's a shooting star hidden on this shoe.",
+      "headline": "Spot the star",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.58,
+          "zoom": 2.2
+        },
+        {
+          "photo": 7,
+          "x": 0.75,
+          "y": 0.48,
+          "zoom": 2.4
+        },
+        {
+          "photo": 0,
+          "x": 0.63,
+          "y": 0.51,
+          "zoom": 2.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Meet the Comet Aeres Nubra.",
+      "headline": "Aeres Nubra",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 0,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Part of Postcards from Comet, all about India.",
+      "headline": "Postcards series",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 5,
+          "x": 0.45,
+          "y": 0.62,
+          "zoom": 1.2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "This postcard is Nubra, Ladakh's mountain valley.",
+      "headline": "Nubra, Ladakh",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.48,
+          "y": 0.52,
+          "zoom": 2
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Earthy browns in faux leather, canvas and suede.",
+      "headline": "Earthy mix",
+      "visual": "cards",
+      "shots": [
+        {
+          "photo": 6,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.4
+        }
+      ],
+      "left": "Faux leather",
+      "right": "Suede"
+    },
+    {
+      "say": "Sitting on a pure rubber sole.",
+      "headline": "Pure rubber",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 8,
+          "x": 0.5,
+          "y": 0.55,
+          "zoom": 1.3
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "So why put a star here?",
+      "headline": "Why a star here?",
+      "visual": "black",
+      "shots": [
+        {
+          "photo": 3,
+          "x": 0.5,
+          "y": 0.6,
+          "zoom": 1.1
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "It's a shooting star over brown mountains. Literally, a comet.",
+      "headline": "Comet, literally",
+      "visual": "photo",
+      "shots": [
+        {
+          "photo": 7,
+          "x": 0.75,
+          "y": 0.48,
+          "zoom": 1.8
+        },
+        {
+          "photo": 1,
+          "x": 0.45,
+          "y": 0.58,
+          "zoom": 1.6
+        }
+      ],
+      "left": "",
+      "right": ""
+    },
+    {
+      "say": "Follow Product Kahani for one product story a day.",
+      "headline": "Follow us",
+      "visual": "cta",
+      "shots": [
+        {
+          "photo": 2,
+          "x": 0.5,
+          "y": 0.5,
+          "zoom": 1
+        }
+      ],
+      "left": "",
+      "right": ""
+    }
+  ]
+}
